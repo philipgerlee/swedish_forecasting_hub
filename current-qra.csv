@@ -755,3 +755,87 @@ reference_date,target_end_date,target,horizon,location,location_name,output_type
 2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.75,256.489286741,256.489286741,396,2026-06-07,6,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|isi-respiro|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
 2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.9,335.005565817,335.005565817,396,2026-06-07,6,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|isi-respiro|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
 2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.975,450.528396065,450.528396065,396,2026-06-07,6,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|isi-respiro|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.1,516.127390387,516.127390387,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.25,723.377086004,723.377086004,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.5,878.592729169,878.592729169,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.75,1057.89960619,1057.89960619,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.9,1301.68038649,1301.68038649,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,quantile,0.975,1641.8478598,1641.8478598,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.1,779.774556994,779.774556994,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.25,1092.64690173,1092.64690173,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.5,1325.08096431,1325.08096431,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.75,1593.94403703,1593.94403703,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.9,1959.94504768,1959.94504768,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,quantile,0.975,2463.74176094,2463.74176094,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.1,943.600233089,943.600233089,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.25,1322.10461979,1322.10461979,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.5,1602.52083948,1602.52083948,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.75,1927.03254478,1927.03254478,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.9,2368.97904018,2368.97904018,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,quantile,0.975,2974.45206276,2974.45206276,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.1,1088.91649288,1088.91649288,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.25,1525.63765663,1525.63765663,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.5,1848.61489468,1848.61489468,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.75,2222.48791709,2222.48791709,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.9,2731.79939492,2731.79939492,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,quantile,0.975,3427.46109448,3427.46109448,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.1,52.572553997,52.572553997,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.25,74.1123462605,74.1123462605,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.5,93.559521886,93.559521886,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.75,115.405167015,115.405167015,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.9,144.29352265,144.29352265,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.975,196.761619067,196.761619067,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.1,97.9276860813,97.9276860813,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.25,137.637706622,137.637706622,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.5,170.368740584,170.368740584,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.75,207.620707491,207.620707491,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.9,257.534567638,257.534567638,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.975,338.151746355,338.151746355,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.1,183.610373799,183.610373799,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.25,257.64669709,257.64669709,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.5,315.472943728,315.472943728,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.75,381.829776987,381.829776987,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.9,471.4639875,471.4639875,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.975,605.259029831,605.259029831,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.1,271.386770831,271.386770831,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.25,380.588181247,380.588181247,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.5,464.122857559,464.122857559,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.75,560.295752528,560.295752528,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.9,690.620904662,690.620904662,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.975,878.893244499,878.893244499,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.1,63.0174591729,63.0174591729,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.25,88.7417020741,88.7417020741,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.5,111.248038468,111.248038468,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.75,136.641629831,136.641629831,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.9,170.371982188,170.371982188,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.975,229.322575335,229.322575335,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.1,114.599990212,114.599990212,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.25,160.989289547,160.989289547,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.5,198.603398832,198.603398832,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.75,241.518647277,241.518647277,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.9,299.161370502,299.161370502,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.975,390.126001414,390.126001414,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.1,202.265829677,202.265829677,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.25,283.775924431,283.775924431,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.5,347.066082687,347.066082687,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.75,419.759838427,419.759838427,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.9,518.042251551,518.042251551,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.975,663.415563831,663.415563831,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.025,2,2,396,2026-06-07,1,zhang-xgb,1,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.1,318.392772402,318.392772402,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.25,446.425784441,446.425784441,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.5,543.727834745,543.727834745,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.75,655.867822132,655.867822132,396,2026-06-07,1,zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.9,807.983780571,807.983780571,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.975,1025.42979373,1025.42979373,396,2026-06-07,1,zhang-xgb,0.001,false,2026-08-25T00:00:00Z

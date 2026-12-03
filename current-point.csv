@@ -359,3 +359,15 @@ dvirnas-edm,2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra
 gerlee-history,2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,186.25249391150007,gerlee-history/2026-11-29-gerlee-history.csv
 isi-respiro,2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,190.218,isi-respiro/2026-11-29-isi-respiro.csv
 zhang-xgb,2026-11-29,2026-12-20,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,343.2452392578125,zhang-xgb/2026-11-29-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-06,weekly incident influenza cases,0,SE,Sverige,993.6209106445312,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-13,weekly incident influenza cases,1,SE,Sverige,1498.5003662109375,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-20,weekly incident influenza cases,2,SE,Sverige,1812.2235107421875,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE,Sverige,2090.50146484375,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-M,Region Skåne,105.92195892333984,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-M,Region Skåne,192.7761993408203,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-M,Region Skåne,356.8569641113281,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-M,Region Skåne,524.9471435546875,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-06,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,125.92375946044922,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-13,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,224.70335388183594,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-20,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,392.5818176269531,zhang-xgb/2026-12-06-zhang-xgb.csv
+zhang-xgb,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,614.9627685546875,zhang-xgb/2026-12-06-zhang-xgb.csv
