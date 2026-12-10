@@ -432,26 +432,38 @@ gerlee-history,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Väs
 isi-respiro,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,220.862,isi-respiro/2026-12-06-isi-respiro.csv
 zhang-xgb,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,614.9627685546875,zhang-xgb/2026-12-06-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE,Sverige,1636.522825092264,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE,Sverige,2238.2254440108604,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE,Sverige,1691.1121826171875,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE,Sverige,2114.4487152159195,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE,Sverige,2598.7706183237783,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE,Sverige,2269.879150390625,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE,Sverige,2304.9873984831,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE,Sverige,3031.9019814380686,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE,Sverige,2511.480224609375,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE,Sverige,1621.654397822898,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE,Sverige,2839.728447398474,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE,Sverige,2514.42919921875,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-M,Region Skåne,200.40664171155134,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-M,Region Skåne,212.89659755639263,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-M,Region Skåne,236.8359375,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-M,Region Skåne,318.5082732524756,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-M,Region Skåne,368.81717326011056,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-M,Region Skåne,397.53497314453125,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-M,Region Skåne,285.81214999440004,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-M,Region Skåne,497.94484680856743,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-M,Region Skåne,573.6173706054688,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-M,Region Skåne,174.96256268839005,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-M,Region Skåne,471.7355201054657,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-M,Region Skåne,664.4774780273438,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,229.2297003612915,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,300.1454351395078,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,291.4161376953125,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,297.18592834748307,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,497.0357339905541,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,496.89691162109375,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,339.5031601331741,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,493.67129106773336,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,726.192626953125,zhang-xgb/2026-12-13-zhang-xgb.csv
 dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,235.98109955936866,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+gerlee-history,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,532.0534942824936,gerlee-history/2026-12-13-gerlee-history.csv
 zhang-xgb,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,640.1325073242188,zhang-xgb/2026-12-13-zhang-xgb.csv
