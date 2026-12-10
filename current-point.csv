@@ -431,3 +431,15 @@ dvirnas-edm,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra
 gerlee-history,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,254.92824848432417,gerlee-history/2026-12-06-gerlee-history.csv
 isi-respiro,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,220.862,isi-respiro/2026-12-06-isi-respiro.csv
 zhang-xgb,2026-12-06,2026-12-27,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,614.9627685546875,zhang-xgb/2026-12-06-zhang-xgb.csv
+dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE,Sverige,1636.522825092264,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE,Sverige,2114.4487152159195,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE,Sverige,2304.9873984831,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE,Sverige,1621.654397822898,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-M,Region Skåne,200.40664171155134,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-M,Region Skåne,318.5082732524756,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-M,Region Skåne,285.81214999440004,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-M,Region Skåne,174.96256268839005,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-13,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,229.2297003612915,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-20,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,297.18592834748307,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2026-12-27,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,339.5031601331741,dvirnas-edm/2026-12-13-dvirnas-edm.csv
+dvirnas-edm,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,235.98109955936866,dvirnas-edm/2026-12-13-dvirnas-edm.csv
