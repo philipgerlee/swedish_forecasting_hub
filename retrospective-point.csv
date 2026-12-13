@@ -47,6 +47,18 @@ gerlee-history,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,1.5116521657284503,6.0,available,2025W41,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
 gerlee-history,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,1.5166609034282443,11.0,available,2025W42,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
 gerlee-history,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,2.141748543056918,13.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE,Sverige,mean,,17.43,29.0,available,2025W40,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE,Sverige,mean,,21.51,33.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE,Sverige,mean,,27.41,59.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE,Sverige,mean,,34.64,55.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,2.01,1.0,available,2025W40,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,2.41,4.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.88,4.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.26,4.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,2.5,3.0,available,2025W40,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,2.74,6.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.94,11.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
+holmstedt-hybrid,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,2.97,13.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-05-holmstedt-hybrid.csv
 isi-respiro,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE,Sverige,mean,,14.362,29.0,available,2025W40,2026-08-25T00:00:00Z,isi-respiro/2025-10-05-isi-respiro.csv
 isi-respiro,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE,Sverige,mean,,15.701,33.0,available,2025W41,2026-08-25T00:00:00Z,isi-respiro/2025-10-05-isi-respiro.csv
 isi-respiro,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE,Sverige,mean,,16.896,59.0,available,2025W42,2026-08-25T00:00:00Z,isi-respiro/2025-10-05-isi-respiro.csv
@@ -119,6 +131,18 @@ gerlee-history,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,1.5207270265863322,11.0,available,2025W42,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
 gerlee-history,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.1448437523435278,13.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
 gerlee-history,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,2.39357246439386,12.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE,Sverige,mean,,24.47,33.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE,Sverige,mean,,31.42,59.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE,Sverige,mean,,39.47,55.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE,Sverige,mean,,46.37,65.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,2.04,4.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,2.8,4.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,3.62,4.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,4.13,9.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,3.34,6.0,available,2025W41,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.91,11.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,4.37,13.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
+holmstedt-hybrid,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,4.54,12.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-12-holmstedt-hybrid.csv
 isi-respiro,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE,Sverige,mean,,30.794,33.0,available,2025W41,2026-08-25T00:00:00Z,isi-respiro/2025-10-12-isi-respiro.csv
 isi-respiro,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE,Sverige,mean,,37.002,59.0,available,2025W42,2026-08-25T00:00:00Z,isi-respiro/2025-10-12-isi-respiro.csv
 isi-respiro,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE,Sverige,mean,,44.65,55.0,available,2025W43,2026-08-25T00:00:00Z,isi-respiro/2025-10-12-isi-respiro.csv
@@ -191,6 +215,18 @@ gerlee-history,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,2.1639697417144026,13.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
 gerlee-history,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.4200841161186863,12.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
 gerlee-history,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.8087418508540014,8.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE,Sverige,mean,,34.02,59.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE,Sverige,mean,,40.33,55.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE,Sverige,mean,,47.68,65.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE,Sverige,mean,,60.02,59.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,3.03,4.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,3.67,4.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,3.98,9.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.94,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,4.69,11.0,available,2025W42,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,5.34,13.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,5.63,12.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
+holmstedt-hybrid,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,5.58,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-19-holmstedt-hybrid.csv
 isi-respiro,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE,Sverige,mean,,37.359,59.0,available,2025W42,2026-08-25T00:00:00Z,isi-respiro/2025-10-19-isi-respiro.csv
 isi-respiro,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE,Sverige,mean,,44.311,55.0,available,2025W43,2026-08-25T00:00:00Z,isi-respiro/2025-10-19-isi-respiro.csv
 isi-respiro,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE,Sverige,mean,,57.012,65.0,available,2025W44,2026-08-25T00:00:00Z,isi-respiro/2025-10-19-isi-respiro.csv
@@ -263,6 +299,18 @@ gerlee-history,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,2.472453402403633,12.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
 gerlee-history,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,3.862844269845057,8.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
 gerlee-history,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,4.240384445998633,5.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
+holmstedt-hybrid,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE,Sverige,mean,,55.77,55.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE,Sverige,mean,,71.44,65.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE,Sverige,mean,,96.65,59.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE,Sverige,mean,,118.35,80.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,4.63,4.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,5.37,9.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,6.05,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,6.18,9.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,8.72,13.0,available,2025W43,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,10.01,12.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,10.76,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
+holmstedt-hybrid,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,10.42,5.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-10-26-holmstedt-hybrid.csv
 isi-respiro,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE,Sverige,mean,,68.7,55.0,available,2025W43,2026-08-25T00:00:00Z,isi-respiro/2025-10-26-isi-respiro.csv
 isi-respiro,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE,Sverige,mean,,81.554,65.0,available,2025W44,2026-08-25T00:00:00Z,isi-respiro/2025-10-26-isi-respiro.csv
 isi-respiro,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE,Sverige,mean,,112.148,59.0,available,2025W45,2026-08-25T00:00:00Z,isi-respiro/2025-10-26-isi-respiro.csv
@@ -335,6 +383,18 @@ gerlee-history,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.954065501247553,8.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
 gerlee-history,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,4.334241512276038,5.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
 gerlee-history,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,9.376244603325496,13.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE,Sverige,mean,,62.13,65.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE,Sverige,mean,,78.22,59.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE,Sverige,mean,,96.41,80.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE,Sverige,mean,,125.92,182.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,4.67,9.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,5.44,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,5.94,9.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,6.52,11.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,10.56,12.0,available,2025W44,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,11.1,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,11.1,5.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
+holmstedt-hybrid,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,11.17,13.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-02-holmstedt-hybrid.csv
 isi-respiro,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE,Sverige,mean,,69.257,65.0,available,2025W44,2026-08-25T00:00:00Z,isi-respiro/2025-11-02-isi-respiro.csv
 isi-respiro,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE,Sverige,mean,,87.104,59.0,available,2025W45,2026-08-25T00:00:00Z,isi-respiro/2025-11-02-isi-respiro.csv
 isi-respiro,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE,Sverige,mean,,121.561,80.0,available,2025W46,2026-08-25T00:00:00Z,isi-respiro/2025-11-02-isi-respiro.csv
@@ -407,6 +467,18 @@ gerlee-history,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,4.459353489053311,5.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
 gerlee-history,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,9.574611475853379,13.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
 gerlee-history,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,15.944784758147872,38.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE,Sverige,mean,,80.34,59.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE,Sverige,mean,,107.6,80.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE,Sverige,mean,,153.19,182.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE,Sverige,mean,,242.8,376.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,7.52,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,9.35,9.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,11.22,11.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,13.58,21.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,12.18,8.0,available,2025W45,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,13.4,5.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,15.03,13.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
+holmstedt-hybrid,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,18.17,38.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-09-holmstedt-hybrid.csv
 isi-respiro,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE,Sverige,mean,,90.584,59.0,available,2025W45,2026-08-25T00:00:00Z,isi-respiro/2025-11-09-isi-respiro.csv
 isi-respiro,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE,Sverige,mean,,117.845,80.0,available,2025W46,2026-08-25T00:00:00Z,isi-respiro/2025-11-09-isi-respiro.csv
 isi-respiro,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE,Sverige,mean,,185.322,182.0,available,2025W47,2026-08-25T00:00:00Z,isi-respiro/2025-11-09-isi-respiro.csv
@@ -479,6 +551,18 @@ gerlee-history,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,9.68545416459554,13.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
 gerlee-history,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,16.141503664222082,38.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
 gerlee-history,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,34.49202677269616,57.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE,Sverige,mean,,75.16,80.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE,Sverige,mean,,95.96,182.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE,Sverige,mean,,144.6,376.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE,Sverige,mean,,261.56,717.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,8.58,9.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,9.71,11.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,12.12,21.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,17.39,38.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,10.53,5.0,available,2025W46,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,12.09,13.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,15.33,38.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
+holmstedt-hybrid,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,22.33,57.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-16-holmstedt-hybrid.csv
 isi-respiro,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE,Sverige,mean,,83.414,80.0,available,2025W46,2026-08-25T00:00:00Z,isi-respiro/2025-11-16-isi-respiro.csv
 isi-respiro,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE,Sverige,mean,,113.46,182.0,available,2025W47,2026-08-25T00:00:00Z,isi-respiro/2025-11-16-isi-respiro.csv
 isi-respiro,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE,Sverige,mean,,182.972,376.0,available,2025W48,2026-08-25T00:00:00Z,isi-respiro/2025-11-16-isi-respiro.csv
@@ -551,6 +635,18 @@ gerlee-history,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,16.172053913569844,38.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
 gerlee-history,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,34.55347931761233,57.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
 gerlee-history,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,69.60806465531567,120.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE,Sverige,mean,,112.42,182.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE,Sverige,mean,,193.97,376.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE,Sverige,mean,,393.46,717.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE,Sverige,mean,,814.49,1325.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,11.17,11.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,16.33,21.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,27.01,38.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,47.65,76.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,9.84,13.0,available,2025W47,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,14.76,38.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,25.24,57.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
+holmstedt-hybrid,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,47.35,120.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-23-holmstedt-hybrid.csv
 isi-respiro,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE,Sverige,mean,,116.214,182.0,available,2025W47,2026-08-25T00:00:00Z,isi-respiro/2025-11-23-isi-respiro.csv
 isi-respiro,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE,Sverige,mean,,184.991,376.0,available,2025W48,2026-08-25T00:00:00Z,isi-respiro/2025-11-23-isi-respiro.csv
 isi-respiro,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE,Sverige,mean,,340.394,717.0,available,2025W49,2026-08-25T00:00:00Z,isi-respiro/2025-11-23-isi-respiro.csv
@@ -623,6 +719,18 @@ gerlee-history,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-O,V�
 gerlee-history,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,35.44787845453909,57.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
 gerlee-history,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,71.49585996606702,120.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
 gerlee-history,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,137.85586795139426,158.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
+holmstedt-hybrid,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE,Sverige,mean,,269.97,376.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE,Sverige,mean,,540.24,717.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE,Sverige,mean,,1136.85,1325.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE,Sverige,mean,,1831.67,1638.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,16.98,21.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,30.06,38.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,58.84,76.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,104.16,107.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,16.27,38.0,available,2025W48,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,29.74,57.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,57.3,120.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
+holmstedt-hybrid,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,94.65,158.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-11-30-holmstedt-hybrid.csv
 isi-respiro,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE,Sverige,mean,,302.088,376.0,available,2025W48,2026-08-25T00:00:00Z,isi-respiro/2025-11-30-isi-respiro.csv
 isi-respiro,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE,Sverige,mean,,545.879,717.0,available,2025W49,2026-08-25T00:00:00Z,isi-respiro/2025-11-30-isi-respiro.csv
 isi-respiro,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE,Sverige,mean,,849.473,1325.0,available,2025W50,2026-08-25T00:00:00Z,isi-respiro/2025-11-30-isi-respiro.csv
@@ -695,6 +803,18 @@ gerlee-history,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-O,V
 gerlee-history,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,88.73255608860603,120.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
 gerlee-history,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,171.8109687908419,158.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
 gerlee-history,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,181.63557219318855,118.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE,Sverige,mean,,597.14,717.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE,Sverige,mean,,1133.04,1325.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE,Sverige,mean,,2004.71,1638.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE,Sverige,mean,,2465.67,1682.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,33.26,38.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,65.82,76.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,126.45,107.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,172.47,138.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,48.27,57.0,available,2025W49,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,88.03,120.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,148.98,158.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
+holmstedt-hybrid,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,181.13,118.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-07-holmstedt-hybrid.csv
 isi-respiro,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE,Sverige,mean,,665.843,717.0,available,2025W49,2026-08-25T00:00:00Z,isi-respiro/2025-12-07-isi-respiro.csv
 isi-respiro,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE,Sverige,mean,,1099.733,1325.0,available,2025W50,2026-08-25T00:00:00Z,isi-respiro/2025-12-07-isi-respiro.csv
 isi-respiro,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE,Sverige,mean,,1381.8,1638.0,available,2025W51,2026-08-25T00:00:00Z,isi-respiro/2025-12-07-isi-respiro.csv
@@ -767,6 +887,18 @@ gerlee-history,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-O,V
 gerlee-history,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,197.77201276037866,158.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
 gerlee-history,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,208.5318470254104,118.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
 gerlee-history,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,211.97978829756175,281.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE,Sverige,mean,,1045.49,1325.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE,Sverige,mean,,1697.69,1638.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE,Sverige,mean,,2402.86,1682.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE,Sverige,mean,,2403.0,2227.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,63.05,76.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,118.1,107.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,193.5,138.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,207.31,190.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,87.28,120.0,available,2025W50,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,145.7,158.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,219.61,118.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
+holmstedt-hybrid,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,241.1,281.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-14-holmstedt-hybrid.csv
 isi-respiro,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE,Sverige,mean,,1123.765,1325.0,available,2025W50,2026-08-25T00:00:00Z,isi-respiro/2025-12-14-isi-respiro.csv
 isi-respiro,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE,Sverige,mean,,1506.55,1638.0,available,2025W51,2026-08-25T00:00:00Z,isi-respiro/2025-12-14-isi-respiro.csv
 isi-respiro,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE,Sverige,mean,,1561.049,1682.0,available,2025W52,2026-08-25T00:00:00Z,isi-respiro/2025-12-14-isi-respiro.csv
@@ -839,6 +971,18 @@ gerlee-history,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-O,V
 gerlee-history,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,233.32438274714457,118.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
 gerlee-history,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,233.64206831608158,281.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
 gerlee-history,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,182.86459340792362,260.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE,Sverige,mean,,1666.17,1638.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE,Sverige,mean,,2200.53,1682.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE,Sverige,mean,,2351.96,2227.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE,Sverige,mean,,1924.57,1532.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,108.53,107.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,169.01,138.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,203.08,190.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,169.78,126.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,156.21,158.0,available,2025W51,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,229.18,118.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,264.86,281.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
+holmstedt-hybrid,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,222.52,260.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-21-holmstedt-hybrid.csv
 isi-respiro,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE,Sverige,mean,,1741.923,1638.0,available,2025W51,2026-08-25T00:00:00Z,isi-respiro/2025-12-21-isi-respiro.csv
 isi-respiro,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE,Sverige,mean,,1887.588,1682.0,available,2025W52,2026-08-25T00:00:00Z,isi-respiro/2025-12-21-isi-respiro.csv
 isi-respiro,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE,Sverige,mean,,1580.143,2227.0,available,2026W01,2026-08-25T00:00:00Z,isi-respiro/2025-12-21-isi-respiro.csv
@@ -911,6 +1055,18 @@ gerlee-history,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-O,V
 gerlee-history,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,201.49877936600132,281.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
 gerlee-history,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,159.47964936834325,260.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
 gerlee-history,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,140.65430079663935,151.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
+holmstedt-hybrid,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE,Sverige,mean,,1654.75,1682.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE,Sverige,mean,,1625.19,2227.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE,Sverige,mean,,1373.51,1532.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE,Sverige,mean,,1058.67,1082.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,120.41,138.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,135.76,190.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,126.8,126.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,103.39,130.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,174.35,118.0,available,2025W52,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,190.74,281.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,175.61,260.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
+holmstedt-hybrid,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,142.44,151.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2025-12-28-holmstedt-hybrid.csv
 isi-respiro,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE,Sverige,mean,,1768.896,1682.0,available,2025W52,2026-08-25T00:00:00Z,isi-respiro/2025-12-28-isi-respiro.csv
 isi-respiro,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE,Sverige,mean,,1573.671,2227.0,available,2026W01,2026-08-25T00:00:00Z,isi-respiro/2025-12-28-isi-respiro.csv
 isi-respiro,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE,Sverige,mean,,1386.434,1532.0,available,2026W02,2026-08-25T00:00:00Z,isi-respiro/2025-12-28-isi-respiro.csv
@@ -983,6 +1139,18 @@ gerlee-history,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-O,V
 gerlee-history,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,125.94147559138705,260.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
 gerlee-history,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,113.99313918501204,151.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
 gerlee-history,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,132.72088888756952,135.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE,Sverige,mean,,1541.25,2227.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE,Sverige,mean,,1339.87,1532.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE,Sverige,mean,,1089.49,1082.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE,Sverige,mean,,931.85,968.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,124.76,190.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,118.58,126.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,102.81,130.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,92.56,133.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,139.83,281.0,available,2026W01,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,129.59,260.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,112.56,151.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
+holmstedt-hybrid,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,102.63,135.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-04-holmstedt-hybrid.csv
 isi-respiro,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE,Sverige,mean,,1516.728,2227.0,available,2026W01,2026-08-25T00:00:00Z,isi-respiro/2026-01-04-isi-respiro.csv
 isi-respiro,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE,Sverige,mean,,1335.398,1532.0,available,2026W02,2026-08-25T00:00:00Z,isi-respiro/2026-01-04-isi-respiro.csv
 isi-respiro,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE,Sverige,mean,,1203.525,1082.0,available,2026W03,2026-08-25T00:00:00Z,isi-respiro/2026-01-04-isi-respiro.csv
@@ -1055,6 +1223,18 @@ gerlee-history,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-O,V
 gerlee-history,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,179.95654957402624,151.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
 gerlee-history,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,210.39188251334681,135.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
 gerlee-history,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,264.58062458180586,203.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE,Sverige,mean,,2010.14,1532.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE,Sverige,mean,,1953.22,1082.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE,Sverige,mean,,1945.73,968.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE,Sverige,mean,,1905.75,1107.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,169.78,126.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,170.53,130.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,173.63,133.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,170.93,189.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,243.92,260.0,available,2026W02,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,271.11,151.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,290.33,135.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
+holmstedt-hybrid,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,286.44,203.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-11-holmstedt-hybrid.csv
 isi-respiro,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE,Sverige,mean,,2115.974,1532.0,available,2026W02,2026-08-25T00:00:00Z,isi-respiro/2026-01-11-isi-respiro.csv
 isi-respiro,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE,Sverige,mean,,2019.412,1082.0,available,2026W03,2026-08-25T00:00:00Z,isi-respiro/2026-01-11-isi-respiro.csv
 isi-respiro,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE,Sverige,mean,,1750.352,968.0,available,2026W04,2026-08-25T00:00:00Z,isi-respiro/2026-01-11-isi-respiro.csv
@@ -1127,6 +1307,18 @@ gerlee-history,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-O,V
 gerlee-history,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,263.91417371820637,135.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
 gerlee-history,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,336.0731157311942,203.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
 gerlee-history,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,358.3042037501376,230.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE,Sverige,mean,,1630.88,1082.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE,Sverige,mean,,1588.51,968.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE,Sverige,mean,,1568.58,1107.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE,Sverige,mean,,1612.27,1404.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,138.6,130.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,139.72,133.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,144.89,189.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,160.34,215.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,257.96,151.0,available,2026W03,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,261.43,135.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,261.81,203.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
+holmstedt-hybrid,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,268.17,230.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-18-holmstedt-hybrid.csv
 isi-respiro,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE,Sverige,mean,,1327.462,1082.0,available,2026W03,2026-08-25T00:00:00Z,isi-respiro/2026-01-18-isi-respiro.csv
 isi-respiro,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE,Sverige,mean,,1220.824,968.0,available,2026W04,2026-08-25T00:00:00Z,isi-respiro/2026-01-18-isi-respiro.csv
 isi-respiro,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE,Sverige,mean,,1146.982,1107.0,available,2026W05,2026-08-25T00:00:00Z,isi-respiro/2026-01-18-isi-respiro.csv
@@ -1199,6 +1391,18 @@ gerlee-history,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-O,V
 gerlee-history,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,273.72763669208865,203.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
 gerlee-history,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,287.39969151707567,230.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
 gerlee-history,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,347.21825121398876,281.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
+holmstedt-hybrid,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE,Sverige,mean,,1154.34,968.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE,Sverige,mean,,1100.09,1107.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE,Sverige,mean,,1095.21,1404.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE,Sverige,mean,,1135.9,1616.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,125.72,133.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,131.79,189.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,145.65,215.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,168.94,224.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,181.92,135.0,available,2026W04,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,169.89,203.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,167.64,230.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
+holmstedt-hybrid,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,176.03,281.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-01-25-holmstedt-hybrid.csv
 isi-respiro,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE,Sverige,mean,,917.523,968.0,available,2026W04,2026-08-25T00:00:00Z,isi-respiro/2026-01-25-isi-respiro.csv
 isi-respiro,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE,Sverige,mean,,857.963,1107.0,available,2026W05,2026-08-25T00:00:00Z,isi-respiro/2026-01-25-isi-respiro.csv
 isi-respiro,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE,Sverige,mean,,830.064,1404.0,available,2026W06,2026-08-25T00:00:00Z,isi-respiro/2026-01-25-isi-respiro.csv
@@ -1271,6 +1475,18 @@ gerlee-history,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-O,V
 gerlee-history,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,233.7029541119091,230.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
 gerlee-history,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,280.9515468590381,281.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
 gerlee-history,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,267.66588444314334,257.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE,Sverige,mean,,1001.63,1107.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE,Sverige,mean,,1025.76,1404.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE,Sverige,mean,,1074.77,1616.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE,Sverige,mean,,1153.02,1529.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,134.61,189.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,147.13,215.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,166.56,224.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,201.19,188.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,152.28,203.0,available,2026W05,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,165.74,230.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,185.63,281.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
+holmstedt-hybrid,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,209.18,257.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-01-holmstedt-hybrid.csv
 isi-respiro,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE,Sverige,mean,,921.3,1107.0,available,2026W05,2026-08-25T00:00:00Z,isi-respiro/2026-02-01-isi-respiro.csv
 isi-respiro,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE,Sverige,mean,,913.566,1404.0,available,2026W06,2026-08-25T00:00:00Z,isi-respiro/2026-02-01-isi-respiro.csv
 isi-respiro,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE,Sverige,mean,,874.198,1616.0,available,2026W07,2026-08-25T00:00:00Z,isi-respiro/2026-02-01-isi-respiro.csv
@@ -1343,6 +1559,18 @@ gerlee-history,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-O,V
 gerlee-history,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,255.97741921893834,281.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
 gerlee-history,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,241.28753792229566,257.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
 gerlee-history,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,177.25486073424355,185.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE,Sverige,mean,,1057.8,1404.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE,Sverige,mean,,1076.13,1616.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE,Sverige,mean,,1101.76,1529.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE,Sverige,mean,,1043.3,1252.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,172.13,215.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,186.86,224.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,209.5,188.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,206.16,156.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,195.94,230.0,available,2026W06,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,219.51,281.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,236.74,257.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
+holmstedt-hybrid,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,223.36,185.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-08-holmstedt-hybrid.csv
 isi-respiro,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE,Sverige,mean,,1169.934,1404.0,available,2026W06,2026-08-25T00:00:00Z,isi-respiro/2026-02-08-isi-respiro.csv
 isi-respiro,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE,Sverige,mean,,1158.919,1616.0,available,2026W07,2026-08-25T00:00:00Z,isi-respiro/2026-02-08-isi-respiro.csv
 isi-respiro,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE,Sverige,mean,,1097.43,1529.0,available,2026W08,2026-08-25T00:00:00Z,isi-respiro/2026-02-08-isi-respiro.csv
@@ -1415,6 +1643,18 @@ gerlee-history,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-O,V
 gerlee-history,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,255.87788867788467,257.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
 gerlee-history,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,189.74503077853547,185.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
 gerlee-history,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,176.95943656441057,143.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE,Sverige,mean,,1276.32,1616.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE,Sverige,mean,,1265.46,1529.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE,Sverige,mean,,1149.53,1252.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE,Sverige,mean,,943.23,775.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,194.6,224.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,201.57,188.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,188.9,156.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,153.11,70.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,219.75,281.0,available,2026W07,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,216.94,257.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,192.26,185.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
+holmstedt-hybrid,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,155.97,143.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-15-holmstedt-hybrid.csv
 isi-respiro,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE,Sverige,mean,,1470.507,1616.0,available,2026W07,2026-08-25T00:00:00Z,isi-respiro/2026-02-15-isi-respiro.csv
 isi-respiro,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE,Sverige,mean,,1478.296,1529.0,available,2026W08,2026-08-25T00:00:00Z,isi-respiro/2026-02-15-isi-respiro.csv
 isi-respiro,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE,Sverige,mean,,1301.271,1252.0,available,2026W09,2026-08-25T00:00:00Z,isi-respiro/2026-02-15-isi-respiro.csv
@@ -1487,6 +1727,18 @@ gerlee-history,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-O,V
 gerlee-history,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,201.0585805807218,185.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
 gerlee-history,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,189.5430227855178,143.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
 gerlee-history,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,157.32318671066054,80.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
+holmstedt-hybrid,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE,Sverige,mean,,1475.67,1529.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE,Sverige,mean,,1318.64,1252.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE,Sverige,mean,,1066.44,775.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE,Sverige,mean,,847.55,475.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,198.95,188.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,176.52,156.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,137.61,70.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,105.56,30.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,246.72,257.0,available,2026W08,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,216.27,185.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,172.49,143.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
+holmstedt-hybrid,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,132.36,80.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-02-22-holmstedt-hybrid.csv
 isi-respiro,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE,Sverige,mean,,1681.063,1529.0,available,2026W08,2026-08-25T00:00:00Z,isi-respiro/2026-02-22-isi-respiro.csv
 isi-respiro,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE,Sverige,mean,,1518.713,1252.0,available,2026W09,2026-08-25T00:00:00Z,isi-respiro/2026-02-22-isi-respiro.csv
 isi-respiro,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE,Sverige,mean,,1320.847,775.0,available,2026W10,2026-08-25T00:00:00Z,isi-respiro/2026-02-22-isi-respiro.csv
@@ -1559,6 +1811,18 @@ gerlee-history,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-O,V
 gerlee-history,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,182.6435664870677,143.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
 gerlee-history,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,151.78886801249993,80.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
 gerlee-history,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,113.86952692123731,50.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE,Sverige,mean,,1280.21,1252.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE,Sverige,mean,,999.89,775.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE,Sverige,mean,,776.24,475.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE,Sverige,mean,,590.3,321.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,140.78,156.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,98.62,70.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,69.9,30.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,49.28,25.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,211.58,185.0,available,2026W09,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,165.07,143.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,125.73,80.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
+holmstedt-hybrid,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,93.16,50.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-01-holmstedt-hybrid.csv
 isi-respiro,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE,Sverige,mean,,1366.681,1252.0,available,2026W09,2026-08-25T00:00:00Z,isi-respiro/2026-03-01-isi-respiro.csv
 isi-respiro,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE,Sverige,mean,,1199.55,775.0,available,2026W10,2026-08-25T00:00:00Z,isi-respiro/2026-03-01-isi-respiro.csv
 isi-respiro,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE,Sverige,mean,,912.526,475.0,available,2026W11,2026-08-25T00:00:00Z,isi-respiro/2026-03-01-isi-respiro.csv
@@ -1631,6 +1895,18 @@ gerlee-history,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-O,V
 gerlee-history,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,148.0664386515423,80.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
 gerlee-history,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,109.91421933325732,50.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
 gerlee-history,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,74.78915674725386,39.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE,Sverige,mean,,1079.87,775.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE,Sverige,mean,,894.78,475.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE,Sverige,mean,,721.87,321.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE,Sverige,mean,,568.57,223.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,109.78,70.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,81.84,30.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,59.82,25.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,42.7,17.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,163.82,143.0,available,2026W10,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,131.65,80.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,102.66,50.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
+holmstedt-hybrid,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,78.68,39.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-08-holmstedt-hybrid.csv
 isi-respiro,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE,Sverige,mean,,1005.337,775.0,available,2026W10,2026-08-25T00:00:00Z,isi-respiro/2026-03-08-isi-respiro.csv
 isi-respiro,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE,Sverige,mean,,829.562,475.0,available,2026W11,2026-08-25T00:00:00Z,isi-respiro/2026-03-08-isi-respiro.csv
 isi-respiro,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE,Sverige,mean,,670.62,321.0,available,2026W12,2026-08-25T00:00:00Z,isi-respiro/2026-03-08-isi-respiro.csv
@@ -1703,6 +1979,18 @@ gerlee-history,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-O,V
 gerlee-history,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,95.02545240699374,50.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
 gerlee-history,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,67.52869486827055,39.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
 gerlee-history,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,55.101261422970644,24.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE,Sverige,mean,,783.18,475.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE,Sverige,mean,,647.43,321.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE,Sverige,mean,,521.71,223.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE,Sverige,mean,,413.75,187.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,71.65,30.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,53.03,25.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,38.32,17.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,27.14,11.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,125.25,80.0,available,2026W11,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,100.63,50.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,78.16,39.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
+holmstedt-hybrid,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,59.94,24.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-15-holmstedt-hybrid.csv
 isi-respiro,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE,Sverige,mean,,604.846,475.0,available,2026W11,2026-08-25T00:00:00Z,isi-respiro/2026-03-15-isi-respiro.csv
 isi-respiro,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE,Sverige,mean,,467.688,321.0,available,2026W12,2026-08-25T00:00:00Z,isi-respiro/2026-03-15-isi-respiro.csv
 isi-respiro,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE,Sverige,mean,,381.823,223.0,available,2026W13,2026-08-25T00:00:00Z,isi-respiro/2026-03-15-isi-respiro.csv
@@ -1775,6 +2063,18 @@ gerlee-history,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-O,V
 gerlee-history,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,67.75900425231092,39.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
 gerlee-history,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,56.78558762550084,24.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
 gerlee-history,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,43.688422802766006,27.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE,Sverige,mean,,481.54,321.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE,Sverige,mean,,390.29,223.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE,Sverige,mean,,308.75,187.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE,Sverige,mean,,243.93,175.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,36.91,25.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,28.1,17.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,20.64,11.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,14.99,9.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,78.7,50.0,available,2026W12,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,60.11,39.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,45.22,24.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
+holmstedt-hybrid,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,34.8,27.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-22-holmstedt-hybrid.csv
 isi-respiro,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE,Sverige,mean,,380.13,321.0,available,2026W12,2026-08-25T00:00:00Z,isi-respiro/2026-03-22-isi-respiro.csv
 isi-respiro,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE,Sverige,mean,,290.619,223.0,available,2026W13,2026-08-25T00:00:00Z,isi-respiro/2026-03-22-isi-respiro.csv
 isi-respiro,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE,Sverige,mean,,239.643,187.0,available,2026W14,2026-08-25T00:00:00Z,isi-respiro/2026-03-22-isi-respiro.csv
@@ -1847,6 +2147,18 @@ gerlee-history,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-O,V
 gerlee-history,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,57.24651682129598,24.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
 gerlee-history,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,44.516777416110315,27.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
 gerlee-history,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,56.202041787481974,13.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
+holmstedt-hybrid,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE,Sverige,mean,,316.12,223.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE,Sverige,mean,,261.88,187.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE,Sverige,mean,,213.42,175.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE,Sverige,mean,,174.38,106.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,23.94,17.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,19.68,11.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,15.32,9.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,11.68,8.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,50.24,39.0,available,2026W13,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,40.79,24.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,33.08,27.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
+holmstedt-hybrid,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,27.62,13.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-03-29-holmstedt-hybrid.csv
 isi-respiro,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE,Sverige,mean,,259.677,223.0,available,2026W13,2026-08-25T00:00:00Z,isi-respiro/2026-03-29-isi-respiro.csv
 isi-respiro,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE,Sverige,mean,,201.372,187.0,available,2026W14,2026-08-25T00:00:00Z,isi-respiro/2026-03-29-isi-respiro.csv
 isi-respiro,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE,Sverige,mean,,152.358,175.0,available,2026W15,2026-08-25T00:00:00Z,isi-respiro/2026-03-29-isi-respiro.csv
@@ -1919,6 +2231,18 @@ gerlee-history,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-O,V
 gerlee-history,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,43.10779796629552,27.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
 gerlee-history,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,55.34354753366857,13.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
 gerlee-history,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,53.84189613769122,7.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE,Sverige,mean,,211.93,187.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE,Sverige,mean,,178.4,175.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE,Sverige,mean,,149.5,106.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE,Sverige,mean,,120.24,89.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,16.24,11.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,12.86,9.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,9.91,8.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,7.2,6.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,35.6,24.0,available,2026W14,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,30.44,27.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,26.18,13.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
+holmstedt-hybrid,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,21.54,7.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-05-holmstedt-hybrid.csv
 isi-respiro,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE,Sverige,mean,,171.161,187.0,available,2026W14,2026-08-25T00:00:00Z,isi-respiro/2026-04-05-isi-respiro.csv
 isi-respiro,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE,Sverige,mean,,132.046,175.0,available,2026W15,2026-08-25T00:00:00Z,isi-respiro/2026-04-05-isi-respiro.csv
 isi-respiro,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE,Sverige,mean,,100.869,106.0,available,2026W16,2026-08-25T00:00:00Z,isi-respiro/2026-04-05-isi-respiro.csv
@@ -1991,6 +2315,18 @@ gerlee-history,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-O,V
 gerlee-history,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,54.05469205026311,13.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
 gerlee-history,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,51.41827298802875,7.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
 gerlee-history,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,32.98624942822733,7.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE,Sverige,mean,,173.63,175.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE,Sverige,mean,,156.54,106.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE,Sverige,mean,,133.91,89.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE,Sverige,mean,,112.72,74.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,11.6,9.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,9.81,8.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,7.72,6.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,5.94,2.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,25.92,27.0,available,2026W15,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,23.55,13.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,20.54,7.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
+holmstedt-hybrid,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,18.01,7.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-12-holmstedt-hybrid.csv
 isi-respiro,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE,Sverige,mean,,142.108,175.0,available,2026W15,2026-08-25T00:00:00Z,isi-respiro/2026-04-12-isi-respiro.csv
 isi-respiro,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE,Sverige,mean,,111.559,106.0,available,2026W16,2026-08-25T00:00:00Z,isi-respiro/2026-04-12-isi-respiro.csv
 isi-respiro,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE,Sverige,mean,,89.176,89.0,available,2026W17,2026-08-25T00:00:00Z,isi-respiro/2026-04-12-isi-respiro.csv
@@ -2063,6 +2399,18 @@ gerlee-history,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-O,V
 gerlee-history,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,50.50301438189669,7.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
 gerlee-history,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,32.44777430580571,7.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
 gerlee-history,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,22.725172701338522,7.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE,Sverige,mean,,156.7,106.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE,Sverige,mean,,136.07,89.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE,Sverige,mean,,116.31,74.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE,Sverige,mean,,98.59,65.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,9.1,8.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,7.62,6.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,6.16,2.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,4.88,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,23.19,13.0,available,2026W16,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,20.85,7.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,18.48,7.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
+holmstedt-hybrid,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,16.2,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-19-holmstedt-hybrid.csv
 isi-respiro,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE,Sverige,mean,,141.209,106.0,available,2026W16,2026-08-25T00:00:00Z,isi-respiro/2026-04-19-isi-respiro.csv
 isi-respiro,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE,Sverige,mean,,110.571,89.0,available,2026W17,2026-08-25T00:00:00Z,isi-respiro/2026-04-19-isi-respiro.csv
 isi-respiro,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE,Sverige,mean,,88.821,74.0,available,2026W18,2026-08-25T00:00:00Z,isi-respiro/2026-04-19-isi-respiro.csv
@@ -2135,6 +2483,18 @@ gerlee-history,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-O,V
 gerlee-history,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,31.121684014757516,7.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
 gerlee-history,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,21.788621892774568,7.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
 gerlee-history,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,26.45811535768654,2.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
+holmstedt-hybrid,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE,Sverige,mean,,105.54,89.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE,Sverige,mean,,89.06,74.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE,Sverige,mean,,75.72,65.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE,Sverige,mean,,64.73,53.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,7.19,6.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,6.02,2.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,4.9,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.9,0.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,15.64,7.0,available,2026W17,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,13.41,7.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,11.8,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
+holmstedt-hybrid,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,10.53,2.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-04-26-holmstedt-hybrid.csv
 isi-respiro,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE,Sverige,mean,,87.408,89.0,available,2026W17,2026-08-25T00:00:00Z,isi-respiro/2026-04-26-isi-respiro.csv
 isi-respiro,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE,Sverige,mean,,71.963,74.0,available,2026W18,2026-08-25T00:00:00Z,isi-respiro/2026-04-26-isi-respiro.csv
 isi-respiro,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE,Sverige,mean,,60.137,65.0,available,2026W19,2026-08-25T00:00:00Z,isi-respiro/2026-04-26-isi-respiro.csv
@@ -2207,6 +2567,18 @@ gerlee-history,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-O,V
 gerlee-history,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,20.503772990827507,7.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
 gerlee-history,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,25.296099357237917,2.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
 gerlee-history,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,17.532616829641565,6.0,available,2026W21,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE,Sverige,mean,,84.55,74.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE,Sverige,mean,,77.96,65.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE,Sverige,mean,,71.31,53.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE,Sverige,mean,,63.89,53.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,5.88,2.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,4.98,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,4.1,0.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.25,5.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,9.76,7.0,available,2026W18,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,9.43,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,9.12,2.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
+holmstedt-hybrid,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,8.55,6.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-03-holmstedt-hybrid.csv
 isi-respiro,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE,Sverige,mean,,73.989,74.0,available,2026W18,2026-08-25T00:00:00Z,isi-respiro/2026-05-03-isi-respiro.csv
 isi-respiro,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE,Sverige,mean,,65.609,65.0,available,2026W19,2026-08-25T00:00:00Z,isi-respiro/2026-05-03-isi-respiro.csv
 isi-respiro,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE,Sverige,mean,,52.813,53.0,available,2026W20,2026-08-25T00:00:00Z,isi-respiro/2026-05-03-isi-respiro.csv
@@ -2279,6 +2651,18 @@ gerlee-history,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-O,V
 gerlee-history,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,24.902477329752873,2.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
 gerlee-history,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,17.010274874216638,6.0,available,2026W21,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
 gerlee-history,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,8.38304001181802,2.0,available,2026W22,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE,Sverige,mean,,69.6,65.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE,Sverige,mean,,62.83,53.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE,Sverige,mean,,55.61,53.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE,Sverige,mean,,47.24,30.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,3.5,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,2.94,0.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.39,5.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,1.84,1.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,7.67,7.0,available,2026W19,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,7.72,2.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,7.41,6.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
+holmstedt-hybrid,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,6.49,2.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-10-holmstedt-hybrid.csv
 isi-respiro,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE,Sverige,mean,,64.556,65.0,available,2026W19,2026-08-25T00:00:00Z,isi-respiro/2026-05-10-isi-respiro.csv
 isi-respiro,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE,Sverige,mean,,55.219,53.0,available,2026W20,2026-08-25T00:00:00Z,isi-respiro/2026-05-10-isi-respiro.csv
 isi-respiro,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE,Sverige,mean,,43.293,53.0,available,2026W21,2026-08-25T00:00:00Z,isi-respiro/2026-05-10-isi-respiro.csv
@@ -2351,6 +2735,18 @@ gerlee-history,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-O,V
 gerlee-history,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,16.734586427767546,6.0,available,2026W21,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv
 gerlee-history,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,8.165320602293091,2.0,available,2026W22,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv
 gerlee-history,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,6.081220195833803,2.0,available,2026W23,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE,Sverige,mean,,57.8,53.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE,Sverige,mean,,50.45,53.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE,Sverige,mean,,42.24,30.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE,Sverige,mean,,33.07,19.0,available,2026W23,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,4.39,0.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,4.0,5.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,3.24,1.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,2.28,1.0,available,2026W23,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,6.84,2.0,available,2026W20,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,6.29,6.0,available,2026W21,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,5.32,2.0,available,2026W22,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
+holmstedt-hybrid,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.99,2.0,available,2026W23,2026-08-25T00:00:00Z,holmstedt-hybrid/2026-05-17-holmstedt-hybrid.csv
 isi-respiro,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE,Sverige,mean,,54.504,53.0,available,2026W20,2026-08-25T00:00:00Z,isi-respiro/2026-05-17-isi-respiro.csv
 isi-respiro,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE,Sverige,mean,,44.607,53.0,available,2026W21,2026-08-25T00:00:00Z,isi-respiro/2026-05-17-isi-respiro.csv
 isi-respiro,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE,Sverige,mean,,31.425,30.0,available,2026W22,2026-08-25T00:00:00Z,isi-respiro/2026-05-17-isi-respiro.csv
