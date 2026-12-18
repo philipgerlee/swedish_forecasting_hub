@@ -516,14 +516,26 @@ holmstedt-hybrid,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,V�
 isi-respiro,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,221.978,isi-respiro/2026-12-13-isi-respiro.csv
 zhang-xgb,2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,640.1325073242188,zhang-xgb/2026-12-13-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,2159.268155738637,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,2131.302001953125,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,2573.031288937883,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,2314.7763671875,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,2438.6771251297487,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,2280.108642578125,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,2304.3229613216145,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,2068.815185546875,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,404.1990826899446,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,409.5054626464844,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,558.1234376644268,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,543.4454345703125,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,526.0607389316575,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,575.8778076171875,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,493.99804019888825,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,343.6863098144531,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,388.0490723985545,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,358.7275390625,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,387.5748538383442,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,483.55023193359375,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,425.5688665620156,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,505.2776794433594,zhang-xgb/2026-12-20-zhang-xgb.csv
 gerlee-history,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,463.56287928568713,gerlee-history/2026-12-20-gerlee-history.csv
+zhang-xgb,2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,375.39935302734375,zhang-xgb/2026-12-20-zhang-xgb.csv

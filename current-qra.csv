@@ -923,87 +923,87 @@ reference_date,target_end_date,target,horizon,location,location_name,output_type
 2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.75,520.457518267,520.457518267,396,2026-06-07,7,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|holmstedt-hybrid|isi-respiro|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
 2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.9,632.81960815,632.81960815,396,2026-06-07,7,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|holmstedt-hybrid|isi-respiro|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
 2026-12-13,2027-01-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.975,747.392269338,747.392269338,396,2026-06-07,7,bergstrom-bayesNB|brannstrom-seirlovvader|dvirnas-edm|gerlee-history|holmstedt-hybrid|isi-respiro|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.025,924.741945659,924.741945659,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.1,1060.71991443,1060.71991443,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.25,1435.42421487,1435.42421487,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.5,1623.64185203,1623.64185203,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.75,1940.33358616,1940.33358616,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.9,2964.96568433,2964.96568433,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.975,3455.82755104,3455.82755104,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.025,1102.35847421,1102.35847421,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.1,1263.80863187,1263.80863187,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.25,1710.09973063,1710.09973063,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.5,1932.97657774,1932.97657774,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.75,2307.17366036,2307.17366036,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.9,3529.86822855,3529.86822855,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.975,4110.10673939,4110.10673939,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.025,1044.68412321,1044.68412321,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.1,1197.86313644,1197.86313644,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.25,1620.90908923,1620.90908923,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.5,1832.53164905,1832.53164905,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.75,2188.05601196,2188.05601196,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.9,3346.43717133,3346.43717133,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.975,3897.65394649,3897.65394649,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.025,987.009772223,987.009772223,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.1,1131.91764101,1131.91764101,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.25,1531.71844783,1531.71844783,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.5,1732.08672035,1732.08672035,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.75,2068.93836356,2068.93836356,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.9,3163.00611411,3163.00611411,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.975,3685.20115358,3685.20115358,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.025,171.341627694,171.341627694,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.1,199.273597767,199.273597767,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.25,270.326447188,270.326447188,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.5,311.529276576,311.529276576,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.75,384.299185485,384.299185485,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.9,568.804922064,568.804922064,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.975,680.55571921,680.55571921,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.025,237.416894908,237.416894908,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.1,274.824794398,274.824794398,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.25,372.508706067,372.508706067,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.5,426.605135943,426.605135943,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.75,520.767655655,520.767655655,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.9,778.954770529,778.954770529,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.975,923.95464473,923.95464473,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.025,223.653307029,223.653307029,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.1,259.087354687,259.087354687,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.25,351.223971869,351.223971869,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.5,402.634643353,402.634643353,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.75,492.341046712,492.341046712,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.9,735.18020814,735.18020814,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.975,873.25424438,873.25424438,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.025,209.88971915,209.88971915,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.1,243.349914976,243.349914976,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.25,329.939237671,329.939237671,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.5,378.664150764,378.664150764,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.75,463.91443777,463.91443777,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.9,691.40564575,691.40564575,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.975,822.55384403,822.55384403,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.025,164.408896056,164.408896056,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.1,191.34663518,191.34663518,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.25,259.605307361,259.605307361,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.5,299.455317823,299.455317823,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.75,369.980676903,369.980676903,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.9,546.755635478,546.755635478,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.975,655.017881792,655.017881792,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.025,164.205327764,164.205327764,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.1,191.113872927,191.113872927,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.25,259.290498677,259.290498677,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.5,299.10078583,299.10078583,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.75,369.560237386,369.560237386,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.9,546.108194346,546.108194346,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.975,654.268005088,654.268005088,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.025,180.51505694,180.51505694,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.1,209.762598962,209.762598962,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.25,284.512719323,284.512719323,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.5,327.505606274,327.505606274,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.75,403.24551606,403.24551606,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.9,597.980661298,597.980661298,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.975,714.3475284,714.3475284,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.025,196.824786116,196.824786116,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.1,228.411324997,228.411324997,396,2026-06-07,1,gerlee-history,0.01,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.25,309.734939969,309.734939969,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.5,355.910426717,355.910426717,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.75,436.930794733,436.930794733,396,2026-06-07,1,gerlee-history,0.1,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.9,649.853128249,649.853128249,396,2026-06-07,1,gerlee-history,0.001,false,2026-08-25T00:00:00Z
-2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.975,774.427051713,774.427051713,396,2026-06-07,1,gerlee-history,0,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.025,899.381481277,899.381481277,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.1,1143.95483006,1143.95483006,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.25,1591.22791036,1591.22791036,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.5,1694.08167517,1694.08167517,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.75,2369.02272712,2369.02272712,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.9,2522.64165986,2522.64165986,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE,Sverige,quantile,0.975,3189.72642812,3189.72642812,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.025,1060.38331024,1060.38331024,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.1,1336.97830148,1336.97830148,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.25,1785.52529898,1785.52529898,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.5,1915.39076234,1915.39076234,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.75,2676.67869363,2676.67869363,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.9,2848.33393907,2848.33393907,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE,Sverige,quantile,0.975,3612.43152323,3612.43152323,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.025,1009.40245097,1009.40245097,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.1,1277.21861966,1277.21861966,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.25,1734.72656681,1734.72656681,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.5,1854.87573746,1854.87573746,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.75,2592.90023325,2592.90023325,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.9,2759.68921674,2759.68921674,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE,Sverige,quantile,0.975,3495.49213074,3495.49213074,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.025,949.214132546,949.214132546,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.1,1196.7711974,1196.7711974,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.25,1596.76556558,1596.76556558,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.5,1713.90112873,1713.90112873,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.75,2394.80664291,2394.80664291,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.9,2549.70681625,2549.70681625,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE,Sverige,quantile,0.975,3234.47713852,3234.47713852,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.025,167.269147052,167.269147052,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.1,214.686934124,214.686934124,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.25,301.444121187,301.444121187,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.5,325.527996431,325.527996431,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.75,453.350350102,453.350350102,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.9,492.949201399,492.949201399,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-M,Region Skåne,quantile,0.975,627.064556823,627.064556823,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.025,230.587738052,230.587738052,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.1,294.187335688,294.187335688,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.25,406.139714858,406.139714858,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.5,437.779565212,437.779565212,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.75,610.314464743,610.314464743,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.9,659.234641901,659.234641901,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-M,Region Skåne,quantile,0.975,837.895841916,837.895841916,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.025,220.543479008,220.543479008,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.1,284.693843922,284.693843922,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.25,414.104570586,414.104570586,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.5,441.88097758,441.88097758,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.75,616.666647847,616.666647847,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.9,666.04395821,666.04395821,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-M,Region Skåne,quantile,0.975,843.193065087,843.193065087,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.025,196.704437927,196.704437927,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.1,244.20560479,244.20560479,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.25,291.481336395,291.481336395,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.5,325.436384385,325.436384385,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.75,451.749833104,451.749833104,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.9,491.062967776,491.062967776,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-M,Region Skåne,quantile,0.975,632.633615664,632.633615664,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.025,158.711199938,158.711199938,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.1,202.044138631,202.044138631,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.25,272.336159841,272.336159841,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.5,297.020897455,297.020897455,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.75,413.112556406,413.112556406,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.9,450.273242483,450.273242483,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-20,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,quantile,0.975,574.987013522,574.987013522,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.025,165.044614405,165.044614405,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.1,216.467719091,216.467719091,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.25,333.815455627,333.815455627,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.5,353.724418435,353.724418435,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.75,493.683382309,493.683382309,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.9,535.794643491,535.794643491,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2026-12-27,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,quantile,0.975,676.493352671,676.493352671,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.025,180.083074114,180.083074114,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.1,234.763760059,234.763760059,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.25,354.065034376,354.065034376,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.5,376.269178382,376.269178382,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.75,525.092350648,525.092350648,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.9,569.053824639,569.053824639,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,quantile,0.975,719.288989362,719.288989362,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.025,187.218359403,187.218359403,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.1,235.302587186,235.302587186,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.25,299.499335222,299.499335222,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.5,329.751875226,329.751875226,396,2026-06-07,2,gerlee-history|zhang-xgb,0.1,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.75,458.379524892,458.379524892,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.9,498.163444156,498.163444156,396,2026-06-07,2,gerlee-history|zhang-xgb,0.01,false,2026-08-25T00:00:00Z
+2026-12-20,2027-01-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,quantile,0.975,638.418088334,638.418088334,396,2026-06-07,2,gerlee-history|zhang-xgb,0.001,false,2026-08-25T00:00:00Z
