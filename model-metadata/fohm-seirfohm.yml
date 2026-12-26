@@ -1,0 +1,35 @@
+model_id: fohm-seirfohm
+team_name: Analysis Unit, Public Health Agency of Sweden
+team_abbr: fohm
+model_name: SEIR model with underreporting and reduced contacts during Christmas
+model_abbr: seirfohm
+model_version: 1.0.0
+model_contributors:
+  - name: Gerard Farré
+    affiliation: Analysis Unit, Public Health Agency of Sweden
+  - name: Federico Benzi
+    affiliation: Analysis Unit, Public Health Agency of Sweden
+methods: >-
+  Deterministic SEIR model run at the
+  regional level. Underreporting is captured by a fixed regional factor
+  that converts observed incidence to true infections. Each season starts from a
+  susceptible pool estimated from calibration for all past available seasons
+  (excluding the seasons during covid). At every forecast
+  origin the transmission rate is re-estimated by least squares on the most
+  recent weeks of observed incidence, and the initial states for the model are
+  re-seeded from comparing the simulated incidence from the origin and 
+  the most recent data for reported cases. During the Christmas
+  and New Year holidays the transmission rate is reduced by a region-specific
+  factor representing reduced contacts. Forecasts are produced by integrating
+  the model 4 weeks ahead and converting predicted infections back to
+  reported incidence.
+method_category: Mechanistic model
+data_sources:
+  - Swedish Influenza Forecast Hub target data
+software:
+  - R 4.6.1
+  - deSolve
+code_repository: null
+code_license: null
+license: CC-BY-4.0
+designated_model: true
