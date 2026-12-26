@@ -35,6 +35,18 @@ dvirnas-edm,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,2.204778436914384,6.0,available,2025W41,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-05-dvirnas-edm.csv
 dvirnas-edm,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.647338848684866,11.0,available,2025W42,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-05-dvirnas-edm.csv
 dvirnas-edm,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,2.5504019539360185,13.0,available,2025W43,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-05-dvirnas-edm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE,Sverige,mean,,22.0,29.0,available,2025W40,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE,Sverige,mean,,29.06,33.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE,Sverige,mean,,38.36,59.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE,Sverige,mean,,50.58,55.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,1.19,1.0,available,2025W40,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,1.46,4.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,1.95,4.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,2.6,4.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,5.21,3.0,available,2025W40,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,7.35,6.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,10.36,11.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
+fohm-seirfohm,1,2025-10-05,2025-10-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,14.59,13.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-05-fohm-seirfohm.csv
 gerlee-history,1,2025-10-05,2025-10-05,weekly incident influenza cases,0,SE,Sverige,mean,,15.871059311378746,29.0,available,2025W40,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
 gerlee-history,1,2025-10-05,2025-10-12,weekly incident influenza cases,1,SE,Sverige,mean,,20.84541693245253,33.0,available,2025W41,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
 gerlee-history,1,2025-10-05,2025-10-19,weekly incident influenza cases,2,SE,Sverige,mean,,20.945601133739903,59.0,available,2025W42,2026-08-25T00:00:00Z,gerlee-history/2025-10-05-gerlee-history.csv
@@ -119,6 +131,18 @@ dvirnas-edm,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,2.913262470732614,11.0,available,2025W42,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-12-dvirnas-edm.csv
 dvirnas-edm,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.6277993748373114,13.0,available,2025W43,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-12-dvirnas-edm.csv
 dvirnas-edm,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,2.3412699194923747,12.0,available,2025W44,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-12-dvirnas-edm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE,Sverige,mean,,53.19,33.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE,Sverige,mean,,77.69,59.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE,Sverige,mean,,113.22,55.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE,Sverige,mean,,164.47,65.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,1.53,4.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,1.98,4.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.57,4.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.33,9.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,4.52,6.0,available,2025W41,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,5.8,11.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,7.44,13.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
+fohm-seirfohm,2,2025-10-12,2025-11-02,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,9.53,12.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-12-fohm-seirfohm.csv
 gerlee-history,2,2025-10-12,2025-10-12,weekly incident influenza cases,0,SE,Sverige,mean,,33.992377162824795,33.0,available,2025W41,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
 gerlee-history,2,2025-10-12,2025-10-19,weekly incident influenza cases,1,SE,Sverige,mean,,34.08576889676726,59.0,available,2025W42,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
 gerlee-history,2,2025-10-12,2025-10-26,weekly incident influenza cases,2,SE,Sverige,mean,,39.307705841398686,55.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-12-gerlee-history.csv
@@ -203,6 +227,18 @@ dvirnas-edm,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.69067351507742,13.0,available,2025W43,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-19-dvirnas-edm.csv
 dvirnas-edm,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,3.3066397762273847,12.0,available,2025W44,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-19-dvirnas-edm.csv
 dvirnas-edm,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.310332180592799,8.0,available,2025W45,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-19-dvirnas-edm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE,Sverige,mean,,56.87,59.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE,Sverige,mean,,79.7,55.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE,Sverige,mean,,111.44,65.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE,Sverige,mean,,155.33,59.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,8.61,4.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,13.99,4.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,22.62,9.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,36.29,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,11.97,11.0,available,2025W42,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,18.49,13.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,28.44,12.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
+fohm-seirfohm,3,2025-10-19,2025-11-09,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,43.5,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-19-fohm-seirfohm.csv
 gerlee-history,3,2025-10-19,2025-10-19,weekly incident influenza cases,0,SE,Sverige,mean,,33.07887502735195,59.0,available,2025W42,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
 gerlee-history,3,2025-10-19,2025-10-26,weekly incident influenza cases,1,SE,Sverige,mean,,38.343840677758706,55.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
 gerlee-history,3,2025-10-19,2025-11-02,weekly incident influenza cases,2,SE,Sverige,mean,,45.51244084772907,65.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-10-19-gerlee-history.csv
@@ -287,6 +323,18 @@ dvirnas-edm,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,7.163199241786803,12.0,available,2025W44,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-26-dvirnas-edm.csv
 dvirnas-edm,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,7.410462450598661,8.0,available,2025W45,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-26-dvirnas-edm.csv
 dvirnas-edm,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,4.079670928177643,5.0,available,2025W46,2026-08-25T00:00:00Z,dvirnas-edm/2025-10-26-dvirnas-edm.csv
+fohm-seirfohm,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE,Sverige,mean,,106.55,55.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE,Sverige,mean,,153.74,65.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE,Sverige,mean,,220.84,59.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE,Sverige,mean,,315.22,80.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,8.42,4.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,13.49,9.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,21.5,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,34.01,9.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,23.2,13.0,available,2025W43,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,37.17,12.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,59.09,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
+fohm-seirfohm,4,2025-10-26,2025-11-16,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,92.74,5.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-10-26-fohm-seirfohm.csv
 gerlee-history,4,2025-10-26,2025-10-26,weekly incident influenza cases,0,SE,Sverige,mean,,64.35137000005916,55.0,available,2025W43,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
 gerlee-history,4,2025-10-26,2025-11-02,weekly incident influenza cases,1,SE,Sverige,mean,,71.6265450165833,65.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
 gerlee-history,4,2025-10-26,2025-11-09,weekly incident influenza cases,2,SE,Sverige,mean,,89.68797048075625,59.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-10-26-gerlee-history.csv
@@ -371,6 +419,18 @@ dvirnas-edm,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,13.030509859192275,8.0,available,2025W45,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-02-dvirnas-edm.csv
 dvirnas-edm,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,10.91918579534127,5.0,available,2025W46,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-02-dvirnas-edm.csv
 dvirnas-edm,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,7.120383870001639,13.0,available,2025W47,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-02-dvirnas-edm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE,Sverige,mean,,89.51,65.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE,Sverige,mean,,120.67,59.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE,Sverige,mean,,162.16,80.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE,Sverige,mean,,216.97,182.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,7.24,9.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,10.46,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,15.07,9.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,21.62,11.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,17.26,12.0,available,2025W44,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,20.46,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,24.19,5.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
+fohm-seirfohm,5,2025-11-02,2025-11-23,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,28.5,13.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-02-fohm-seirfohm.csv
 gerlee-history,5,2025-11-02,2025-11-02,weekly incident influenza cases,0,SE,Sverige,mean,,62.41540400386829,65.0,available,2025W44,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
 gerlee-history,5,2025-11-02,2025-11-09,weekly incident influenza cases,1,SE,Sverige,mean,,80.6851877615211,59.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
 gerlee-history,5,2025-11-02,2025-11-16,weekly incident influenza cases,2,SE,Sverige,mean,,90.78210373880438,80.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-11-02-gerlee-history.csv
@@ -455,6 +515,18 @@ dvirnas-edm,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,14.315270853988924,5.0,available,2025W46,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-09-dvirnas-edm.csv
 dvirnas-edm,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,15.680519537706996,13.0,available,2025W47,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-09-dvirnas-edm.csv
 dvirnas-edm,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,11.241368464957421,38.0,available,2025W48,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-09-dvirnas-edm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE,Sverige,mean,,92.78,59.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE,Sverige,mean,,115.11,80.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE,Sverige,mean,,142.58,182.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE,Sverige,mean,,176.02,376.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,17.61,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,26.72,9.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,40.18,11.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,59.6,21.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,15.83,8.0,available,2025W45,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,18.65,5.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,21.91,13.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
+fohm-seirfohm,6,2025-11-09,2025-11-30,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,25.65,38.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-09-fohm-seirfohm.csv
 gerlee-history,6,2025-11-09,2025-11-09,weekly incident influenza cases,0,SE,Sverige,mean,,83.65029848243438,59.0,available,2025W45,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
 gerlee-history,6,2025-11-09,2025-11-16,weekly incident influenza cases,1,SE,Sverige,mean,,93.81801748864694,80.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
 gerlee-history,6,2025-11-09,2025-11-23,weekly incident influenza cases,2,SE,Sverige,mean,,140.75395734638474,182.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-09-gerlee-history.csv
@@ -539,6 +611,18 @@ dvirnas-edm,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,9.26186818523507,13.0,available,2025W47,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-16-dvirnas-edm.csv
 dvirnas-edm,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,15.252681610276774,38.0,available,2025W48,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-16-dvirnas-edm.csv
 dvirnas-edm,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,17.865723693444,57.0,available,2025W49,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-16-dvirnas-edm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE,Sverige,mean,,84.17,80.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE,Sverige,mean,,104.27,182.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE,Sverige,mean,,128.83,376.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE,Sverige,mean,,158.7,717.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,12.4,9.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,16.18,11.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,21.0,21.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,27.1,38.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,10.55,5.0,available,2025W46,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,12.45,13.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,14.66,38.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
+fohm-seirfohm,7,2025-11-16,2025-12-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,17.22,57.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-16-fohm-seirfohm.csv
 gerlee-history,7,2025-11-16,2025-11-16,weekly incident influenza cases,0,SE,Sverige,mean,,69.21669244916185,80.0,available,2025W46,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
 gerlee-history,7,2025-11-16,2025-11-23,weekly incident influenza cases,1,SE,Sverige,mean,,116.66114073287855,182.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
 gerlee-history,7,2025-11-16,2025-11-30,weekly incident influenza cases,2,SE,Sverige,mean,,218.01771196252795,376.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-16-gerlee-history.csv
@@ -623,6 +707,18 @@ dvirnas-edm,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,6.695741861449827,38.0,available,2025W48,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-23-dvirnas-edm.csv
 dvirnas-edm,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,15.337463716719231,57.0,available,2025W49,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-23-dvirnas-edm.csv
 dvirnas-edm,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,33.62353967729512,120.0,available,2025W50,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-23-dvirnas-edm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE,Sverige,mean,,123.79,182.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE,Sverige,mean,,161.56,376.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE,Sverige,mean,,210.2,717.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE,Sverige,mean,,272.01,1325.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,13.62,11.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,17.51,21.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,22.43,38.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,28.54,76.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,6.6,13.0,available,2025W47,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,7.81,38.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,9.24,57.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
+fohm-seirfohm,8,2025-11-23,2025-12-14,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,10.92,120.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-23-fohm-seirfohm.csv
 gerlee-history,8,2025-11-23,2025-11-23,weekly incident influenza cases,0,SE,Sverige,mean,,128.48606662685168,182.0,available,2025W47,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
 gerlee-history,8,2025-11-23,2025-11-30,weekly incident influenza cases,1,SE,Sverige,mean,,232.31235343975192,376.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
 gerlee-history,8,2025-11-23,2025-12-07,weekly incident influenza cases,2,SE,Sverige,mean,,465.3829500151405,717.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-11-23-gerlee-history.csv
@@ -707,6 +803,18 @@ dvirnas-edm,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-O,Väst
 dvirnas-edm,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,18.822873433200595,57.0,available,2025W49,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-30-dvirnas-edm.csv
 dvirnas-edm,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,37.3411890385006,120.0,available,2025W50,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-30-dvirnas-edm.csv
 dvirnas-edm,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,68.20038957356952,158.0,available,2025W51,2026-08-25T00:00:00Z,dvirnas-edm/2025-11-30-dvirnas-edm.csv
+fohm-seirfohm,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE,Sverige,mean,,296.49,376.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE,Sverige,mean,,397.03,717.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE,Sverige,mean,,526.0,1325.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE,Sverige,mean,,687.11,1638.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,16.62,21.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,21.32,38.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,27.22,76.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,34.48,107.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,18.81,38.0,available,2025W48,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,23.47,57.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,29.18,120.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
+fohm-seirfohm,9,2025-11-30,2025-12-21,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,36.11,158.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-11-30-fohm-seirfohm.csv
 gerlee-history,9,2025-11-30,2025-11-30,weekly incident influenza cases,0,SE,Sverige,mean,,299.8744104620034,376.0,available,2025W48,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
 gerlee-history,9,2025-11-30,2025-12-07,weekly incident influenza cases,1,SE,Sverige,mean,,563.7943261265717,717.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
 gerlee-history,9,2025-11-30,2025-12-14,weekly incident influenza cases,2,SE,Sverige,mean,,1093.6811495014867,1325.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-11-30-gerlee-history.csv
@@ -791,6 +899,18 @@ dvirnas-edm,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,87.46975530518637,120.0,available,2025W50,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-07-dvirnas-edm.csv
 dvirnas-edm,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,114.49105282577939,158.0,available,2025W51,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-07-dvirnas-edm.csv
 dvirnas-edm,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,119.08059559050149,118.0,available,2025W52,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-07-dvirnas-edm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE,Sverige,mean,,695.26,717.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE,Sverige,mean,,996.74,1325.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE,Sverige,mean,,1386.97,1638.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE,Sverige,mean,,1852.31,1682.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,44.3,38.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,70.03,76.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,108.0,107.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,152.25,138.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,78.73,57.0,available,2025W49,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,122.56,120.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,185.78,158.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
+fohm-seirfohm,10,2025-12-07,2025-12-28,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,270.57,118.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-07-fohm-seirfohm.csv
 gerlee-history,10,2025-12-07,2025-12-07,weekly incident influenza cases,0,SE,Sverige,mean,,713.6570610355104,717.0,available,2025W49,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
 gerlee-history,10,2025-12-07,2025-12-14,weekly incident influenza cases,1,SE,Sverige,mean,,1412.6478604782742,1325.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
 gerlee-history,10,2025-12-07,2025-12-21,weekly incident influenza cases,2,SE,Sverige,mean,,1659.3501390002093,1638.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-12-07-gerlee-history.csv
@@ -875,6 +995,18 @@ dvirnas-edm,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,145.00241857789257,158.0,available,2025W51,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-14-dvirnas-edm.csv
 dvirnas-edm,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,155.83864087625386,118.0,available,2025W52,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-14-dvirnas-edm.csv
 dvirnas-edm,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,179.8352745992694,281.0,available,2026W01,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-14-dvirnas-edm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE,Sverige,mean,,1231.91,1325.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE,Sverige,mean,,1648.59,1638.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE,Sverige,mean,,2102.91,1682.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE,Sverige,mean,,1875.68,2227.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,78.78,76.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,121.21,107.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,169.78,138.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,152.26,190.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,97.17,120.0,available,2025W50,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,132.51,158.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,176.4,118.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
+fohm-seirfohm,11,2025-12-14,2026-01-04,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,168.3,281.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-14-fohm-seirfohm.csv
 gerlee-history,11,2025-12-14,2025-12-14,weekly incident influenza cases,0,SE,Sverige,mean,,1479.7388560385166,1325.0,available,2025W50,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
 gerlee-history,11,2025-12-14,2025-12-21,weekly incident influenza cases,1,SE,Sverige,mean,,1723.5946530510719,1638.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
 gerlee-history,11,2025-12-14,2025-12-28,weekly incident influenza cases,2,SE,Sverige,mean,,2083.5239774439706,1682.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-14-gerlee-history.csv
@@ -959,6 +1091,18 @@ dvirnas-edm,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,225.69565307151782,118.0,available,2025W52,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-21-dvirnas-edm.csv
 dvirnas-edm,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,220.43369251778566,281.0,available,2026W01,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-21-dvirnas-edm.csv
 dvirnas-edm,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,227.3540376051223,260.0,available,2026W02,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-21-dvirnas-edm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE,Sverige,mean,,2277.14,1638.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE,Sverige,mean,,2932.51,1682.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE,Sverige,mean,,2586.79,2227.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE,Sverige,mean,,2401.36,1532.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,151.94,107.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,209.93,138.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,184.08,190.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,176.53,126.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,202.37,158.0,available,2025W51,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,266.25,118.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,247.48,281.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
+fohm-seirfohm,12,2025-12-21,2026-01-11,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,245.99,260.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-21-fohm-seirfohm.csv
 gerlee-history,12,2025-12-21,2025-12-21,weekly incident influenza cases,0,SE,Sverige,mean,,1609.716495290375,1638.0,available,2025W51,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
 gerlee-history,12,2025-12-21,2025-12-28,weekly incident influenza cases,1,SE,Sverige,mean,,1966.835289324953,1682.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
 gerlee-history,12,2025-12-21,2026-01-04,weekly incident influenza cases,2,SE,Sverige,mean,,1560.2205587806059,2227.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2025-12-21-gerlee-history.csv
@@ -1043,6 +1187,18 @@ dvirnas-edm,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,159.33007957937303,281.0,available,2026W01,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-28-dvirnas-edm.csv
 dvirnas-edm,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,135.00765731266617,260.0,available,2026W02,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-28-dvirnas-edm.csv
 dvirnas-edm,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,138.0579427510311,151.0,available,2026W03,2026-08-25T00:00:00Z,dvirnas-edm/2025-12-28-dvirnas-edm.csv
+fohm-seirfohm,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE,Sverige,mean,,2466.87,1682.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE,Sverige,mean,,2149.83,2227.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE,Sverige,mean,,1993.82,1532.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE,Sverige,mean,,1752.57,1082.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,179.71,138.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,153.99,190.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,145.9,126.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,132.58,130.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,256.48,118.0,available,2025W52,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,241.19,281.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,242.47,260.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
+fohm-seirfohm,13,2025-12-28,2026-01-18,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,232.72,151.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2025-12-28-fohm-seirfohm.csv
 gerlee-history,13,2025-12-28,2025-12-28,weekly incident influenza cases,0,SE,Sverige,mean,,1995.7937164959083,1682.0,available,2025W52,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
 gerlee-history,13,2025-12-28,2026-01-04,weekly incident influenza cases,1,SE,Sverige,mean,,1588.5991583540113,2227.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
 gerlee-history,13,2025-12-28,2026-01-11,weekly incident influenza cases,2,SE,Sverige,mean,,1109.6917688303954,1532.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2025-12-28-gerlee-history.csv
@@ -1127,6 +1283,18 @@ dvirnas-edm,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,80.37271984651917,260.0,available,2026W02,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-04-dvirnas-edm.csv
 dvirnas-edm,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,75.12152554471832,151.0,available,2026W03,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-04-dvirnas-edm.csv
 dvirnas-edm,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,84.84304097772252,135.0,available,2026W04,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-04-dvirnas-edm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE,Sverige,mean,,1481.1,2227.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE,Sverige,mean,,1301.32,1532.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE,Sverige,mean,,1102.27,1082.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE,Sverige,mean,,915.31,968.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,138.78,190.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,131.55,126.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,119.98,130.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,106.71,133.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,108.62,281.0,available,2026W01,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,100.43,260.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,90.67,151.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
+fohm-seirfohm,14,2026-01-04,2026-01-25,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,80.97,135.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-04-fohm-seirfohm.csv
 gerlee-history,14,2026-01-04,2026-01-04,weekly incident influenza cases,0,SE,Sverige,mean,,1314.04585019845,2227.0,available,2026W01,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
 gerlee-history,14,2026-01-04,2026-01-11,weekly incident influenza cases,1,SE,Sverige,mean,,860.5620020257902,1532.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
 gerlee-history,14,2026-01-04,2026-01-18,weekly incident influenza cases,2,SE,Sverige,mean,,658.0705895048179,1082.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2026-01-04-gerlee-history.csv
@@ -1211,6 +1379,18 @@ dvirnas-edm,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,184.2735729623912,151.0,available,2026W03,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-11-dvirnas-edm.csv
 dvirnas-edm,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,156.4280269975392,135.0,available,2026W04,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-11-dvirnas-edm.csv
 dvirnas-edm,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,181.702308211451,203.0,available,2026W05,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-11-dvirnas-edm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE,Sverige,mean,,2246.37,1532.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE,Sverige,mean,,2092.67,1082.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE,Sverige,mean,,1864.75,968.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE,Sverige,mean,,2034.17,1107.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,178.93,126.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,161.85,130.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,141.23,133.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,141.61,189.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,335.95,260.0,available,2026W02,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,345.66,151.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,336.64,135.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
+fohm-seirfohm,15,2026-01-11,2026-02-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,377.94,203.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-11-fohm-seirfohm.csv
 gerlee-history,15,2026-01-11,2026-01-11,weekly incident influenza cases,0,SE,Sverige,mean,,1862.1404961616468,1532.0,available,2026W02,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
 gerlee-history,15,2026-01-11,2026-01-18,weekly incident influenza cases,1,SE,Sverige,mean,,1768.2079831313663,1082.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
 gerlee-history,15,2026-01-11,2026-01-25,weekly incident influenza cases,2,SE,Sverige,mean,,1970.3650852539372,968.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-11-gerlee-history.csv
@@ -1295,6 +1475,18 @@ dvirnas-edm,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,173.77449805227053,135.0,available,2026W04,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-18-dvirnas-edm.csv
 dvirnas-edm,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,161.68918638701135,203.0,available,2026W05,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-18-dvirnas-edm.csv
 dvirnas-edm,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,178.86125067418055,230.0,available,2026W06,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-18-dvirnas-edm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE,Sverige,mean,,1331.2,1082.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE,Sverige,mean,,1169.9,968.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE,Sverige,mean,,1124.34,1107.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE,Sverige,mean,,1029.0,1404.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,116.91,130.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,107.28,133.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,112.14,189.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,137.08,215.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,310.19,151.0,available,2026W03,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,319.39,135.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,334.58,203.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
+fohm-seirfohm,16,2026-01-18,2026-02-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,333.9,230.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-18-fohm-seirfohm.csv
 gerlee-history,16,2026-01-18,2026-01-18,weekly incident influenza cases,0,SE,Sverige,mean,,1445.2691119419153,1082.0,available,2026W03,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
 gerlee-history,16,2026-01-18,2026-01-25,weekly incident influenza cases,1,SE,Sverige,mean,,1654.584048673172,968.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
 gerlee-history,16,2026-01-18,2026-02-01,weekly incident influenza cases,2,SE,Sverige,mean,,2069.6559130876517,1107.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-01-18-gerlee-history.csv
@@ -1379,6 +1571,18 @@ dvirnas-edm,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,170.3987914874082,203.0,available,2026W05,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-25-dvirnas-edm.csv
 dvirnas-edm,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,175.30222527375426,230.0,available,2026W06,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-25-dvirnas-edm.csv
 dvirnas-edm,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,140.57028217183665,281.0,available,2026W07,2026-08-25T00:00:00Z,dvirnas-edm/2026-01-25-dvirnas-edm.csv
+fohm-seirfohm,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE,Sverige,mean,,788.86,968.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE,Sverige,mean,,907.49,1107.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE,Sverige,mean,,951.95,1404.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE,Sverige,mean,,957.92,1616.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,113.01,133.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,116.82,189.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,141.31,215.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,149.76,224.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,131.93,135.0,available,2026W04,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,129.59,203.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,126.33,230.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
+fohm-seirfohm,17,2026-01-25,2026-02-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,118.73,281.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-01-25-fohm-seirfohm.csv
 gerlee-history,17,2026-01-25,2026-01-25,weekly incident influenza cases,0,SE,Sverige,mean,,1257.3082005733663,968.0,available,2026W04,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
 gerlee-history,17,2026-01-25,2026-02-01,weekly incident influenza cases,1,SE,Sverige,mean,,1618.5984110380964,1107.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
 gerlee-history,17,2026-01-25,2026-02-08,weekly incident influenza cases,2,SE,Sverige,mean,,1865.4773417116398,1404.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-01-25-gerlee-history.csv
@@ -1463,6 +1667,18 @@ dvirnas-edm,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,144.54735262555826,230.0,available,2026W06,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-01-dvirnas-edm.csv
 dvirnas-edm,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,165.9602205392833,281.0,available,2026W07,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-01-dvirnas-edm.csv
 dvirnas-edm,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,146.18114422164498,257.0,available,2026W08,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-01-dvirnas-edm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE,Sverige,mean,,949.34,1107.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE,Sverige,mean,,984.65,1404.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE,Sverige,mean,,978.71,1616.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE,Sverige,mean,,948.18,1529.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,132.2,189.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,155.26,215.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,161.1,224.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,159.2,188.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,119.45,203.0,available,2026W05,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,116.43,230.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,108.78,281.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
+fohm-seirfohm,18,2026-02-01,2026-02-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,99.94,257.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-01-fohm-seirfohm.csv
 gerlee-history,18,2026-02-01,2026-02-01,weekly incident influenza cases,0,SE,Sverige,mean,,1246.9330771752868,1107.0,available,2026W05,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
 gerlee-history,18,2026-02-01,2026-02-08,weekly incident influenza cases,1,SE,Sverige,mean,,1435.3222047566858,1404.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
 gerlee-history,18,2026-02-01,2026-02-15,weekly incident influenza cases,2,SE,Sverige,mean,,1634.930221986259,1616.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-02-01-gerlee-history.csv
@@ -1547,6 +1763,18 @@ dvirnas-edm,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,212.85077089743538,281.0,available,2026W07,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-08-dvirnas-edm.csv
 dvirnas-edm,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,194.13571009689778,257.0,available,2026W08,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-08-dvirnas-edm.csv
 dvirnas-edm,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,157.74634176393613,185.0,available,2026W09,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-08-dvirnas-edm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE,Sverige,mean,,1150.44,1404.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE,Sverige,mean,,1122.26,1616.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE,Sverige,mean,,1063.14,1529.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE,Sverige,mean,,979.5,1252.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,250.91,215.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,265.25,224.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,257.05,188.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,229.19,156.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,288.79,230.0,available,2026W06,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,330.6,281.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,353.97,257.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
+fohm-seirfohm,19,2026-02-08,2026-03-01,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,352.97,185.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-08-fohm-seirfohm.csv
 gerlee-history,19,2026-02-08,2026-02-08,weekly incident influenza cases,0,SE,Sverige,mean,,1239.8200555247925,1404.0,available,2026W06,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
 gerlee-history,19,2026-02-08,2026-02-15,weekly incident influenza cases,1,SE,Sverige,mean,,1379.6602307939795,1616.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
 gerlee-history,19,2026-02-08,2026-02-22,weekly incident influenza cases,2,SE,Sverige,mean,,1377.2426318402597,1529.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-08-gerlee-history.csv
@@ -1631,6 +1859,18 @@ dvirnas-edm,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,212.27111344834424,257.0,available,2026W08,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-15-dvirnas-edm.csv
 dvirnas-edm,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,167.98802388061665,185.0,available,2026W09,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-15-dvirnas-edm.csv
 dvirnas-edm,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,135.9396999708718,143.0,available,2026W10,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-15-dvirnas-edm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE,Sverige,mean,,1629.77,1616.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE,Sverige,mean,,1665.66,1529.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE,Sverige,mean,,1625.7,1252.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE,Sverige,mean,,1518.33,775.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,259.76,224.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,256.68,188.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,233.18,156.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,196.79,70.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,260.91,281.0,available,2026W07,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,261.52,257.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,249.75,185.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
+fohm-seirfohm,20,2026-02-15,2026-03-08,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,227.99,143.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-15-fohm-seirfohm.csv
 gerlee-history,20,2026-02-15,2026-02-15,weekly incident influenza cases,0,SE,Sverige,mean,,1541.325030138233,1616.0,available,2026W07,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
 gerlee-history,20,2026-02-15,2026-02-22,weekly incident influenza cases,1,SE,Sverige,mean,,1536.9889671735698,1529.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
 gerlee-history,20,2026-02-15,2026-03-01,weekly incident influenza cases,2,SE,Sverige,mean,,1372.96837391462,1252.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-02-15-gerlee-history.csv
@@ -1715,6 +1955,18 @@ dvirnas-edm,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,263.1158511323915,185.0,available,2026W09,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-22-dvirnas-edm.csv
 dvirnas-edm,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,175.79359293964032,143.0,available,2026W10,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-22-dvirnas-edm.csv
 dvirnas-edm,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,133.84491185967818,80.0,available,2026W11,2026-08-25T00:00:00Z,dvirnas-edm/2026-02-22-dvirnas-edm.csv
+fohm-seirfohm,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE,Sverige,mean,,1832.03,1529.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE,Sverige,mean,,1829.78,1252.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE,Sverige,mean,,1737.95,775.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE,Sverige,mean,,1575.56,475.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,232.64,188.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,212.08,156.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,180.98,70.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,146.32,30.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,343.8,257.0,available,2026W08,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,351.68,185.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,335.79,143.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
+fohm-seirfohm,21,2026-02-22,2026-03-15,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,300.73,80.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-02-22-fohm-seirfohm.csv
 gerlee-history,21,2026-02-22,2026-02-22,weekly incident influenza cases,0,SE,Sverige,mean,,1625.8339902757916,1529.0,available,2026W08,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
 gerlee-history,21,2026-02-22,2026-03-01,weekly incident influenza cases,1,SE,Sverige,mean,,1468.0137640811365,1252.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
 gerlee-history,21,2026-02-22,2026-03-08,weekly incident influenza cases,2,SE,Sverige,mean,,1269.6653076423634,775.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-02-22-gerlee-history.csv
@@ -1799,6 +2051,18 @@ dvirnas-edm,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,183.93758837157776,143.0,available,2026W10,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-01-dvirnas-edm.csv
 dvirnas-edm,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,147.15742221622187,80.0,available,2026W11,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-01-dvirnas-edm.csv
 dvirnas-edm,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,123.47046395060673,50.0,available,2026W12,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-01-dvirnas-edm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE,Sverige,mean,,1542.67,1252.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE,Sverige,mean,,1452.1,775.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE,Sverige,mean,,1314.94,475.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE,Sverige,mean,,1150.57,321.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,167.82,156.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,144.84,70.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,120.02,30.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,96.24,25.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,262.65,185.0,available,2026W09,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,248.09,143.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,224.79,80.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
+fohm-seirfohm,22,2026-03-01,2026-03-22,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,196.33,50.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-01-fohm-seirfohm.csv
 gerlee-history,22,2026-03-01,2026-03-01,weekly incident influenza cases,0,SE,Sverige,mean,,1360.9798781675947,1252.0,available,2026W09,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
 gerlee-history,22,2026-03-01,2026-03-08,weekly incident influenza cases,1,SE,Sverige,mean,,1164.4245067661254,775.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
 gerlee-history,22,2026-03-01,2026-03-15,weekly incident influenza cases,2,SE,Sverige,mean,,1001.4282155811918,475.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-03-01-gerlee-history.csv
@@ -1883,6 +2147,18 @@ dvirnas-edm,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,116.57761326241408,80.0,available,2026W11,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-08-dvirnas-edm.csv
 dvirnas-edm,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,101.11388817122672,50.0,available,2026W12,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-08-dvirnas-edm.csv
 dvirnas-edm,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,79.6566778158163,39.0,available,2026W13,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-08-dvirnas-edm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE,Sverige,mean,,1105.3,775.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE,Sverige,mean,,979.85,475.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE,Sverige,mean,,847.23,321.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE,Sverige,mean,,717.09,223.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,125.86,70.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,104.46,30.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,84.25,25.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,66.42,17.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,150.16,143.0,available,2026W10,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,126.64,80.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,104.3,50.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
+fohm-seirfohm,23,2026-03-08,2026-03-29,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,84.27,39.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-08-fohm-seirfohm.csv
 gerlee-history,23,2026-03-08,2026-03-08,weekly incident influenza cases,0,SE,Sverige,mean,,1056.580017427869,775.0,available,2026W10,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
 gerlee-history,23,2026-03-08,2026-03-15,weekly incident influenza cases,1,SE,Sverige,mean,,921.7962881967068,475.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
 gerlee-history,23,2026-03-08,2026-03-22,weekly incident influenza cases,2,SE,Sverige,mean,,677.7733516410829,321.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-08-gerlee-history.csv
@@ -1967,6 +2243,18 @@ dvirnas-edm,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,93.76792874115182,50.0,available,2026W12,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-15-dvirnas-edm.csv
 dvirnas-edm,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,77.99310512206158,39.0,available,2026W13,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-15-dvirnas-edm.csv
 dvirnas-edm,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,51.404414963171575,24.0,available,2026W14,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-15-dvirnas-edm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE,Sverige,mean,,638.4,475.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE,Sverige,mean,,555.97,321.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE,Sverige,mean,,477.88,223.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE,Sverige,mean,,406.01,187.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,54.31,30.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,45.79,25.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,38.18,17.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,31.51,11.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,110.34,80.0,available,2026W11,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,91.72,50.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,75.0,39.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
+fohm-seirfohm,24,2026-03-15,2026-04-05,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,60.49,24.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-15-fohm-seirfohm.csv
 gerlee-history,24,2026-03-15,2026-03-15,weekly incident influenza cases,0,SE,Sverige,mean,,672.6288674421764,475.0,available,2026W11,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
 gerlee-history,24,2026-03-15,2026-03-22,weekly incident influenza cases,1,SE,Sverige,mean,,468.92575307081063,321.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
 gerlee-history,24,2026-03-15,2026-03-29,weekly incident influenza cases,2,SE,Sverige,mean,,346.7940707028944,223.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-15-gerlee-history.csv
@@ -2051,6 +2339,18 @@ dvirnas-edm,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,53.05949212238886,39.0,available,2026W13,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-22-dvirnas-edm.csv
 dvirnas-edm,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,37.79959700121921,24.0,available,2026W14,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-22-dvirnas-edm.csv
 dvirnas-edm,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,27.073648773187887,27.0,available,2026W15,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-22-dvirnas-edm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE,Sverige,mean,,375.55,321.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE,Sverige,mean,,323.49,223.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE,Sverige,mean,,276.72,187.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE,Sverige,mean,,235.13,175.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,21.75,25.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,17.98,17.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,14.82,11.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,12.17,9.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,59.42,50.0,available,2026W12,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,49.26,39.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,40.52,24.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
+fohm-seirfohm,25,2026-03-22,2026-04-12,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,33.08,27.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-22-fohm-seirfohm.csv
 gerlee-history,25,2026-03-22,2026-03-22,weekly incident influenza cases,0,SE,Sverige,mean,,309.02565630323534,321.0,available,2026W12,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
 gerlee-history,25,2026-03-22,2026-03-29,weekly incident influenza cases,1,SE,Sverige,mean,,230.47933910862457,223.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
 gerlee-history,25,2026-03-22,2026-04-05,weekly incident influenza cases,2,SE,Sverige,mean,,184.26880611143997,187.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-03-22-gerlee-history.csv
@@ -2135,6 +2435,18 @@ dvirnas-edm,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,31.82705280804108,24.0,available,2026W14,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-29-dvirnas-edm.csv
 dvirnas-edm,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,23.7344161282352,27.0,available,2026W15,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-29-dvirnas-edm.csv
 dvirnas-edm,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,25.229160393460813,13.0,available,2026W16,2026-08-25T00:00:00Z,dvirnas-edm/2026-03-29-dvirnas-edm.csv
+fohm-seirfohm,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE,Sverige,mean,,242.64,223.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE,Sverige,mean,,205.16,187.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE,Sverige,mean,,172.78,175.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE,Sverige,mean,,144.91,106.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,17.31,17.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,14.0,11.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,11.3,9.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,9.09,8.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,35.43,39.0,available,2026W13,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,28.89,24.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,23.46,27.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
+fohm-seirfohm,26,2026-03-29,2026-04-19,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,18.97,13.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-03-29-fohm-seirfohm.csv
 gerlee-history,26,2026-03-29,2026-03-29,weekly incident influenza cases,0,SE,Sverige,mean,,247.00262637346856,223.0,available,2026W13,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
 gerlee-history,26,2026-03-29,2026-04-05,weekly incident influenza cases,1,SE,Sverige,mean,,201.10141901681357,187.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
 gerlee-history,26,2026-03-29,2026-04-12,weekly incident influenza cases,2,SE,Sverige,mean,,146.33273674543864,175.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-03-29-gerlee-history.csv
@@ -2219,6 +2531,18 @@ dvirnas-edm,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,21.41983756639097,27.0,available,2026W15,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-05-dvirnas-edm.csv
 dvirnas-edm,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,22.182115048739902,13.0,available,2026W16,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-05-dvirnas-edm.csv
 dvirnas-edm,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,29.992204850094826,7.0,available,2026W17,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-05-dvirnas-edm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE,Sverige,mean,,161.92,187.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE,Sverige,mean,,134.45,175.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE,Sverige,mean,,111.4,106.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE,Sverige,mean,,92.06,89.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,11.24,11.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,8.89,9.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,7.03,8.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,5.55,6.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,26.41,24.0,available,2026W14,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,21.09,27.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,16.8,13.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
+fohm-seirfohm,27,2026-04-05,2026-04-26,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,13.34,7.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-05-fohm-seirfohm.csv
 gerlee-history,27,2026-04-05,2026-04-05,weekly incident influenza cases,0,SE,Sverige,mean,,173.1713524871476,187.0,available,2026W14,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
 gerlee-history,27,2026-04-05,2026-04-12,weekly incident influenza cases,1,SE,Sverige,mean,,118.49697519381749,175.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
 gerlee-history,27,2026-04-05,2026-04-19,weekly incident influenza cases,2,SE,Sverige,mean,,94.8643091579371,106.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-04-05-gerlee-history.csv
@@ -2303,6 +2627,18 @@ dvirnas-edm,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,12.521658870433676,13.0,available,2026W16,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-12-dvirnas-edm.csv
 dvirnas-edm,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,17.110015054475728,7.0,available,2026W17,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-12-dvirnas-edm.csv
 dvirnas-edm,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,20.693774506865786,7.0,available,2026W18,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-12-dvirnas-edm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE,Sverige,mean,,131.05,175.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE,Sverige,mean,,106.94,106.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE,Sverige,mean,,87.11,89.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE,Sverige,mean,,70.82,74.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,7.01,9.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,5.46,8.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,4.25,6.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,3.31,2.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,15.73,27.0,available,2026W15,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,12.4,13.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,9.76,7.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
+fohm-seirfohm,28,2026-04-12,2026-05-03,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,7.67,7.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-12-fohm-seirfohm.csv
 gerlee-history,28,2026-04-12,2026-04-12,weekly incident influenza cases,0,SE,Sverige,mean,,129.7711399437468,175.0,available,2026W15,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
 gerlee-history,28,2026-04-12,2026-04-19,weekly incident influenza cases,1,SE,Sverige,mean,,104.92370441990755,106.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
 gerlee-history,28,2026-04-12,2026-04-26,weekly incident influenza cases,2,SE,Sverige,mean,,72.01449831992096,89.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-12-gerlee-history.csv
@@ -2387,6 +2723,18 @@ dvirnas-edm,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,22.424122176094297,7.0,available,2026W17,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-19-dvirnas-edm.csv
 dvirnas-edm,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,23.58637353090633,7.0,available,2026W18,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-19-dvirnas-edm.csv
 dvirnas-edm,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,23.75143485429381,7.0,available,2026W19,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-19-dvirnas-edm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE,Sverige,mean,,119.13,106.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE,Sverige,mean,,95.78,89.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE,Sverige,mean,,76.88,74.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE,Sverige,mean,,61.61,65.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,5.57,8.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,4.27,6.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,3.28,2.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,2.51,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,17.13,13.0,available,2026W16,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,13.26,7.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,10.26,7.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
+fohm-seirfohm,29,2026-04-19,2026-05-10,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,7.92,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-19-fohm-seirfohm.csv
 gerlee-history,29,2026-04-19,2026-04-19,weekly incident influenza cases,0,SE,Sverige,mean,,149.0635919525817,106.0,available,2026W16,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
 gerlee-history,29,2026-04-19,2026-04-26,weekly incident influenza cases,1,SE,Sverige,mean,,116.59015608156975,89.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
 gerlee-history,29,2026-04-19,2026-05-03,weekly incident influenza cases,2,SE,Sverige,mean,,71.86899105484198,74.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-04-19-gerlee-history.csv
@@ -2471,6 +2819,18 @@ dvirnas-edm,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,14.180696093750608,7.0,available,2026W18,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-26-dvirnas-edm.csv
 dvirnas-edm,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,14.24745872103461,7.0,available,2026W19,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-26-dvirnas-edm.csv
 dvirnas-edm,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,10.05587097266968,2.0,available,2026W20,2026-08-25T00:00:00Z,dvirnas-edm/2026-04-26-dvirnas-edm.csv
+fohm-seirfohm,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE,Sverige,mean,,70.8,89.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE,Sverige,mean,,56.5,74.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE,Sverige,mean,,45.05,65.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE,Sverige,mean,,35.88,53.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,4.84,6.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,3.67,2.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.78,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,2.11,0.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,8.11,7.0,available,2026W17,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,6.25,7.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,4.82,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
+fohm-seirfohm,30,2026-04-26,2026-05-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.71,2.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-04-26-fohm-seirfohm.csv
 gerlee-history,30,2026-04-26,2026-04-26,weekly incident influenza cases,0,SE,Sverige,mean,,74.0212035146929,89.0,available,2026W17,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
 gerlee-history,30,2026-04-26,2026-05-03,weekly incident influenza cases,1,SE,Sverige,mean,,37.01935469281594,74.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
 gerlee-history,30,2026-04-26,2026-05-10,weekly incident influenza cases,2,SE,Sverige,mean,,5.049917864074729,65.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-04-26-gerlee-history.csv
@@ -2555,6 +2915,18 @@ dvirnas-edm,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,11.645831241269969,7.0,available,2026W19,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-03-dvirnas-edm.csv
 dvirnas-edm,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,8.86441576244426,2.0,available,2026W20,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-03-dvirnas-edm.csv
 dvirnas-edm,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,5.350079323385242,6.0,available,2026W21,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-03-dvirnas-edm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE,Sverige,mean,,58.41,74.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE,Sverige,mean,,46.21,65.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE,Sverige,mean,,36.54,53.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE,Sverige,mean,,28.87,53.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,3.57,2.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,2.69,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.02,0.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,1.52,5.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,4.3,7.0,available,2026W18,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.3,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.52,2.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
+fohm-seirfohm,31,2026-05-03,2026-05-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,1.93,6.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-03-fohm-seirfohm.csv
 gerlee-history,31,2026-05-03,2026-05-03,weekly incident influenza cases,0,SE,Sverige,mean,,57.631856096358206,74.0,available,2026W18,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
 gerlee-history,31,2026-05-03,2026-05-10,weekly incident influenza cases,1,SE,Sverige,mean,,29.04396628785321,65.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
 gerlee-history,31,2026-05-03,2026-05-17,weekly incident influenza cases,2,SE,Sverige,mean,,30.74833492732634,53.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-05-03-gerlee-history.csv
@@ -2639,6 +3011,18 @@ dvirnas-edm,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,8.235099146583623,2.0,available,2026W20,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-10-dvirnas-edm.csv
 dvirnas-edm,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,5.732678842577859,6.0,available,2026W21,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-10-dvirnas-edm.csv
 dvirnas-edm,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.9662655093528745,2.0,available,2026W22,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-10-dvirnas-edm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE,Sverige,mean,,47.91,65.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE,Sverige,mean,,37.66,53.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE,Sverige,mean,,29.59,53.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE,Sverige,mean,,23.23,30.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,1.18,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,0.88,0.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,0.66,5.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,0.5,1.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,4.24,7.0,available,2026W19,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.23,2.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.45,6.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
+fohm-seirfohm,32,2026-05-10,2026-05-31,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,1.86,2.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-10-fohm-seirfohm.csv
 gerlee-history,32,2026-05-10,2026-05-10,weekly incident influenza cases,0,SE,Sverige,mean,,46.88070500966333,65.0,available,2026W19,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
 gerlee-history,32,2026-05-10,2026-05-17,weekly incident influenza cases,1,SE,Sverige,mean,,48.8914724915802,53.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
 gerlee-history,32,2026-05-10,2026-05-24,weekly incident influenza cases,2,SE,Sverige,mean,,0.0,53.0,available,2026W21,2026-08-25T00:00:00Z,gerlee-history/2026-05-10-gerlee-history.csv
@@ -2723,6 +3107,18 @@ dvirnas-edm,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-O,Väs
 dvirnas-edm,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,6.032514731936892,6.0,available,2026W21,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-17-dvirnas-edm.csv
 dvirnas-edm,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,3.8522005026423978,2.0,available,2026W22,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-17-dvirnas-edm.csv
 dvirnas-edm,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,3.0049774822672575,2.0,available,2026W23,2026-08-25T00:00:00Z,dvirnas-edm/2026-05-17-dvirnas-edm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE,Sverige,mean,,41.64,53.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE,Sverige,mean,,32.56,53.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE,Sverige,mean,,25.44,30.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE,Sverige,mean,,19.87,19.0,available,2026W23,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-M,Region Skåne,mean,,4.06,0.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-M,Region Skåne,mean,,3.02,5.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-M,Region Skåne,mean,,2.24,1.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-M,Region Skåne,mean,,1.67,1.0,available,2026W23,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,mean,,4.2,2.0,available,2026W20,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,mean,,3.17,6.0,available,2026W21,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,mean,,2.4,2.0,available,2026W22,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
+fohm-seirfohm,33,2026-05-17,2026-06-07,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,mean,,1.81,2.0,available,2026W23,2026-08-25T00:00:00Z,fohm-seirfohm/2026-05-17-fohm-seirfohm.csv
 gerlee-history,33,2026-05-17,2026-05-17,weekly incident influenza cases,0,SE,Sverige,mean,,67.1414167516391,53.0,available,2026W20,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv
 gerlee-history,33,2026-05-17,2026-05-24,weekly incident influenza cases,1,SE,Sverige,mean,,5.917275242400649,53.0,available,2026W21,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv
 gerlee-history,33,2026-05-17,2026-05-31,weekly incident influenza cases,2,SE,Sverige,mean,,0.0,30.0,available,2026W22,2026-08-25T00:00:00Z,gerlee-history/2026-05-17-gerlee-history.csv

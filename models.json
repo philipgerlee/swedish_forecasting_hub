@@ -25,6 +25,14 @@
       "has_current": true
     },
     {
+      "model_id": "fohm-seirfohm",
+      "model_name": "SEIR model with underreporting and reduced contacts during Christmas",
+      "team_name": "Analysis Unit, Public Health Agency of Sweden",
+      "method_category": "Mechanistic model",
+      "has_retrospective": true,
+      "has_current": true
+    },
+    {
       "model_id": "gerlee-history",
       "model_name": "Adaptive historical-season regression",
       "team_name": "Philip Gerlee",
