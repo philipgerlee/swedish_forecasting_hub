@@ -695,27 +695,39 @@ gerlee-history,2026-12-27,2027-01-17,weekly incident influenza cases,3,SE-O,Väs
 holmstedt-hybrid,2026-12-27,2027-01-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,218.48,holmstedt-hybrid/2026-12-27-holmstedt-hybrid.csv
 isi-respiro,2026-12-27,2027-01-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,185.477,isi-respiro/2026-12-27-isi-respiro.csv
 zhang-xgb,2026-12-27,2027-01-17,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,276.7732238769531,zhang-xgb/2026-12-27-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE,Sverige,1981.807744,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE,Sverige,1854.0219133437886,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE,Sverige,2007.5972900390625,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE,Sverige,1603.033208,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE,Sverige,1819.0438266875776,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE,Sverige,1464.5108642578125,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE,Sverige,1764.812835,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE,Sverige,1188.6326160711699,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE,Sverige,982.87548828125,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE,Sverige,1907.768357,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE,Sverige,878.5161707892985,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE,Sverige,898.3364868164062,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-M,Region Skåne,208.572259,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-M,Region Skåne,229.1171745771597,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-M,Region Skåne,248.59588623046875,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-M,Region Skåne,179.695012,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-M,Region Skåne,232.23434915431943,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-M,Region Skåne,204.87442016601562,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-M,Region Skåne,186.967043,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-M,Region Skåne,158.68003872641822,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-M,Region Skåne,189.08642578125,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-M,Region Skåne,259.113754,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-M,Region Skåne,151.29012445223634,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-M,Region Skåne,194.9052276611328,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,293.387391,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,319.67422042162764,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-03,weekly incident influenza cases,0,SE-O,Västra Götalandsregionen,325.2521667480469,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,234.124524,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,383.3484408432553,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-10,weekly incident influenza cases,1,SE-O,Västra Götalandsregionen,213.64566040039062,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,224.056416,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,326.6486678793676,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-17,weekly incident influenza cases,2,SE-O,Västra Götalandsregionen,225.34274291992188,zhang-xgb/2027-01-03-zhang-xgb.csv
+bergstrom-bayesNB,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,219.913973,bergstrom-bayesNB/2027-01-03-bergstrom-bayesNB.csv
 gerlee-history,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,246.66578097680605,gerlee-history/2027-01-03-gerlee-history.csv
 zhang-xgb,2027-01-03,2027-01-24,weekly incident influenza cases,3,SE-O,Västra Götalandsregionen,258.03466796875,zhang-xgb/2027-01-03-zhang-xgb.csv
